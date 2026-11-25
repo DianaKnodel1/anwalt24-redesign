@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { ArrowRight, Building2, ChevronDown, ChevronsRight, Newspaper, Search } from "lucide-react";
-import { articles, authors, benefits, cities, facts, fields, navItems } from "@/data/home";
+import { ArrowRight, Building2, ChevronDown, ChevronsRight, CircleHelp, Facebook, Headphones, MapPin, MessagesSquare, Newspaper, Scale, Search, Twitter, User, Users, UsersRound } from "lucide-react";
+import { articles, authors, benefits, cities, facts, footerCompany, footerLawyer, legal, type Author } from "@/data/home";
+import { allFields, mainMenu } from "@/data/menu";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -17,18 +18,33 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const benefitIcons = [Users, Scale, MapPin, Newspaper];
+const Dashes = () => <p className="overflow-hidden whitespace-nowrap text-xl font-bold tracking-[0.15em]">{"--- ".repeat(22)}</p>;
+
 function Index() {
+  const nav = mainMenu.filter((m) => m.label && m.label !== "Für Rechtsanwälte");
   return (
-    <div className="font-sans">
+    <div className="font-sans text-foreground">
       <div className="mx-auto flex max-w-[1290px] items-center justify-between px-4 py-3 text-sm text-muted-foreground">
-        <img src="/images/wk.svg" alt="Wolters Kluwer" className="h-4" />
-        <div className="flex gap-4"><a href="#anwaelte" className="border-r border-border pr-4 hover:text-foreground">Für Rechtsanwälte</a><a href="#" className="hover:text-foreground">Anmelden</a></div>
+        <img src="/images/wk-gray.svg" alt="Wolters Kluwer" className="h-[15px]" />
+        <div className="flex gap-4"><a href="#anwaelte" className="border-r-2 border-muted-foreground/60 pr-4 hover:text-foreground">Für Rechtsanwälte</a><a href="#" className="hover:text-foreground">Anmelden</a></div>
       </div>
-      <header className="bg-secondary text-secondary-foreground">
-        <div className="mx-auto flex max-w-[1290px] flex-wrap items-center gap-6 px-4 py-2.5">
-          <img src="/images/logo.svg" alt="anwalt24" className="h-9" />
-          <nav className="flex flex-1 flex-wrap gap-x-6 gap-y-1">{navItems.map((n) => <a key={n} href="#" className="hover:text-primary">{n}</a>)}</nav>
-          <form className="flex" onSubmit={(e) => e.preventDefault()}>
+      <header className="relative z-30 bg-secondary text-secondary-foreground">
+        <div className="mx-auto flex max-w-[1290px] flex-wrap items-center gap-x-7 px-4">
+          <img src="/images/logo.svg" alt="anwalt24" className="h-9 py-0" />
+          <nav className="flex flex-1 flex-wrap">
+            {nav.map((m) => (
+              <div key={m.label} className="group relative">
+                <a href="#" className="flex h-[60px] items-center gap-1 px-2.5 hover:text-primary">{m.label}</a>
+                {m.items.length > 0 && (
+                  <div className="invisible absolute left-0 top-full w-[560px] bg-secondary p-5 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100">
+                    <ul className="grid grid-cols-2 gap-x-6 gap-y-1.5 text-sm">{m.items.map((i) => <li key={i}><a href="#" className="flex gap-1 hover:text-primary"><ChevronsRight className="mt-0.5 size-3.5 shrink-0 text-primary" />{i}</a></li>)}</ul>
+                  </div>
+                )}
+              </div>
+            ))}
+          </nav>
+          <form className="flex py-2.5" onSubmit={(e) => e.preventDefault()}>
             <label className="flex items-center gap-2 bg-background px-3 text-foreground"><Search className="size-4 text-muted-foreground" /><input placeholder="Rechtsgrundlagen" className="h-10 w-44 bg-transparent outline-none" /></label>
             <button className="bg-primary px-6 text-primary-foreground" aria-label="Suchen"><ArrowRight className="size-5" /></button>
           </form>
@@ -41,8 +57,8 @@ function Index() {
           <div className="bg-secondary px-8 py-10 text-secondary-foreground">
             <h1 className="mb-6 font-display text-3xl md:text-[33px]">Finden Sie den passenden Rechtsanwalt!</h1>
             <form className="flex flex-col gap-2 sm:flex-row" onSubmit={(e) => e.preventDefault()}>
-              <input defaultValue="Gütersloh" className="h-9 flex-1 bg-background px-3 text-center text-foreground outline-none" aria-label="Ort" />
-              <label className="relative flex-1"><select aria-label="Rechtsgebiet" className="h-9 w-full appearance-none bg-background px-3 text-center text-foreground">{fields.map((f) => <option key={f}>{f}</option>)}</select><ChevronDown className="pointer-events-none absolute right-3 top-2 size-5 text-primary" /></label>
+              <Select label="Ort" options={["Gütersloh", ...cities.map((c) => c.name)]} />
+              <Select label="Rechtsgebiet" options={allFields} defaultValue="Architektenrecht" />
               <button className="h-9 bg-primary px-6 uppercase text-primary-foreground hover:opacity-90">Suchen</button>
             </form>
           </div>
@@ -55,53 +71,102 @@ function Index() {
         <Box icon={<Newspaper />} title="Die Top 5 Autoren">{authors.map((a) => <Item key={a.name}>{a.name} <span className="text-muted-foreground">aus</span> {a.city}</Item>)}</Box>
       </section>
 
-      <section className="mx-auto max-w-[1290px] space-y-4 px-4 pb-12">
+      <section className="mx-auto max-w-[1290px] space-y-4 px-4 pb-6">
+        <Dashes />
         <h2 className="font-display text-3xl text-primary">NEU: LTO Anwaltsprofil - exklusiv für anwalt24-Kund:innen</h2>
         <p>Mit dem neuen LTO Anwaltsprofil ergänzen Sie Ihre bestehende Online-Präsenz um eine professionelle Expertenseite auf Deutschlands reichweitenstärkstem Online-Nachrichtenportal für Juristinnen und Juristen.</p>
         <p>Präsentieren Sie Ihre fachlichen Schwerpunkte, Qualifikationen und Veröffentlichungen dort, wo täglich juristische Fachinformationen, Branchentrends und aktuelle Rechtsthemen von Kolleginnen und Kollegen, Kanzleien, Unternehmen sowie potenziellen Mandantinnen und Mandanten verfolgt werden.</p>
         <p>Zeigen Sie wofür Sie stehen und nutzen Sie die enorme Reichweite von LTO, um Ihre digitale Präsenz abzurunden.</p>
-        <a href="https://www.lto.de/anwaltsprofile/buchen-j-azrp-aw24" className="inline-block font-bold text-primary">Mehr erfahren</a>
+        <p className="text-sm font-bold">Speziell für anwalt24-Kund:innen: 3 Monate kostenlos testen und Rabatt auf das erste Jahr sichern.</p>
+        <a href="https://www.lto.de/anwaltsprofile/buchen-j-azrp-aw24" className="inline-block bg-band text-lg font-bold text-primary">Mehr erfahren</a>
+        <Dashes />
       </section>
 
-      <section className="bg-muted py-12">
-        <div className="mx-auto grid max-w-[1290px] gap-6 px-4 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mx-auto max-w-[1290px] px-4 pb-6">
+        <h2 className="mb-5 font-display text-[33px]">Die aktuellsten Fachartikel unserer Rechtsanwälte</h2>
+        <div className="space-y-14">
           {articles.map((a) => (
-            <article key={a.title} className="flex flex-col bg-card shadow-sm">
-              <img src={a.img} alt={a.field} loading="lazy" className="aspect-[16/9] w-full object-cover" />
-              <div className="flex flex-1 flex-col gap-2 p-5">
-                <a href="#" className="text-sm text-primary">{a.field}</a>
-                <h3 className="font-display text-lg font-semibold leading-snug">{a.title}</h3>
-                <p className="text-xs text-muted-foreground">25.11.2026 · {a.reads} Mal gelesen</p>
-                {a.text && <p className="text-sm">{a.text}</p>}
-                <div className="mt-auto flex items-center gap-3 border-t border-border pt-4 text-sm">
-                  <img src={a.author.img} alt={a.author.name} className="size-11 rounded-full object-cover" />
-                  <div><p className="text-xs text-muted-foreground">Veröffentlicht von Rechtsanwalt</p><p className="font-semibold">{a.author.name}</p><p className="text-xs">aus {a.author.city} · <a href="#" className="text-primary">Nachricht senden</a></p></div>
+            <article key={a.title}>
+              <div className="flex flex-col gap-4 sm:flex-row">
+                <img src={a.img} alt={a.field} loading="lazy" className="aspect-[9/5] w-full shrink-0 object-cover sm:w-[200px]" />
+                <div className="space-y-3">
+                  <h3 className="text-[22px] font-semibold leading-snug text-ink-2 hover:text-primary"><a href="#">{a.title}</a></h3>
+                  <a href="#" className="flex items-center text-muted-foreground"><ChevronsRight className="size-4 text-primary" />{a.field}</a>
+                  <p className="text-muted-foreground">25.11.2026 <span className="mx-3">•</span>{a.reads} Mal gelesen</p>
+                  <p>{a.text}</p>
                 </div>
               </div>
+              <AuthorBand author={a.author} />
             </article>
           ))}
         </div>
-        <div className="mt-8 text-center"><a href="#" className="inline-block bg-primary px-8 py-3 uppercase text-primary-foreground">Mehr Fachartikel</a></div>
+        <div className="mt-8 text-center"><a href="#" className="inline-block bg-primary px-4 py-2 text-sm uppercase text-primary-foreground">Mehr Fachartikel</a></div>
       </section>
 
-      <section id="anwaelte" className="mx-auto max-w-[1290px] px-4 py-14 text-center">
-        <h2 className="font-display text-3xl">Für Rechtsanwälte</h2>
-        <p className="mt-2 text-xl text-primary">Viele Mandanten für wenig Geld</p>
-        <p className="mx-auto mt-4 max-w-3xl">Mit den Produkten von anwalt24 bieten wir Ihnen die ideale Lösung für ein erfolgreiches Anwalts- und Kanzleimarketing im Internet. Mit einem Eintrag auf anwalt24 haben Sie die Möglichkeit, mit einem Klick gefunden zu werden und sich mit Ihrem Beratungsangebot den potenziellen Mandanten kompetent und hochwertig zu präsentieren.</p>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{benefits.map((b) => <div key={b} className="border border-border p-6 font-semibold">{b}</div>)}</div>
-        <a href="#" className="mt-8 inline-block bg-primary px-8 py-3 font-semibold uppercase text-primary-foreground">Jetzt Premium-Profil sichern!</a>
+      <section id="anwaelte" className="bg-ink pb-8 pt-4 text-secondary-foreground">
+        <div className="mx-auto max-w-[1290px] px-4">
+          <h2 className="font-display text-[33px]">Für Rechtsanwälte</h2>
+          <p className="mt-8 font-display uppercase">Viele Mandanten für wenig Geld</p>
+          <p className="mt-4">Mit den Produkten von anwalt24 bieten wir Ihnen die ideale Lösung für ein erfolgreiches Anwalts- und Kanzleimarketing im Internet. Mit einem Eintrag auf anwalt24 haben Sie die Möglichkeit, mit einem Klick gefunden zu werden und sich mit Ihrem Beratungsangebot den potenziellen Mandanten kompetent und hochwertig zu präsentieren.</p>
+          <div className="mt-24 grid gap-10 text-center sm:grid-cols-2 lg:grid-cols-4">
+            {benefits.map((b, i) => { const I = benefitIcons[i] ?? UsersRound; return (
+              <div key={b} className="flex flex-col items-center gap-20">
+                <div className="flex size-40 items-center justify-center rounded-full bg-background text-ink"><I className="size-20" strokeWidth={1.4} /></div>
+                <p className="mx-auto max-w-[190px]">{b}</p>
+              </div>
+            ); })}
+          </div>
+          <div className="mt-14 text-center"><a href="https://www.anwalt24.de/info/fuer-rechtsanwaelte" className="inline-block bg-primary px-4 py-3 uppercase text-primary-foreground">Jetzt Premium-Profil sichern!</a></div>
+        </div>
       </section>
 
-      <footer className="bg-secondary text-secondary-foreground">
-        <div className="mx-auto flex max-w-[1290px] flex-wrap items-center justify-between gap-6 px-4 py-10 text-sm">
-          <div className="space-y-1"><p>Service- &amp; Hilfeportal <a className="text-primary" href="https://hilfe.wolterskluwer.de/">hilfe.wolterskluwer.de</a></p><p>Telefon <a className="text-primary" href="tel:+49223337607250">02233 3760 - 7250</a></p><p className="flex gap-4 pt-2"><a href="https://www.facebook.com/anwalt24.de">Facebook</a><a href="https://twitter.com/anwalt24de">Twitter</a></p></div>
-          <div className="text-right"><img src="/images/wk-positive.svg" alt="Wolters Kluwer Deutschland GmbH" className="ml-auto h-6" /><p className="mt-2 opacity-70">When you have to be right</p></div>
+      <footer className="bg-ink-2 text-secondary-foreground">
+        <div className="mx-auto grid max-w-[1290px] gap-6 px-4 py-6 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-secondary-foreground/30">
+          <FootCol icon={<User className="size-4" />} title="Für Anwälte">{footerLawyer.map(([l, h]) => <a key={l} href={h} className="block hover:text-primary">{l}</a>)}</FootCol>
+          <FootCol icon={<MessagesSquare className="size-4" />} title="Soziale Netzwerke"><div className="flex gap-6 pl-5 pt-1"><a href="https://www.facebook.com/anwalt24.de" aria-label="Facebook"><Facebook className="size-4" /></a><a href="https://twitter.com/anwalt24de" aria-label="Twitter"><Twitter className="size-4" /></a></div></FootCol>
+          <FootCol icon={<CircleHelp className="size-4" />} title="Service- & Hilfeportal">
+            <a href="https://hilfe.wolterskluwer.de/" className="block">https://hilfe.wolterskluwer.de</a>
+            <p className="-ml-7 flex items-center gap-3 pt-4 text-sm uppercase"><Headphones className="size-4" />Telefon</p>
+            <a href="tel:+49223337607250" className="block">02233 3760 - 7250</a>
+          </FootCol>
+          <FootCol icon={<UsersRound className="size-4" />} title="anwalt24">{footerCompany.map(([l, h]) => <a key={l} href={h} className="block hover:text-primary">{l}</a>)}</FootCol>
+        </div>
+        <div className="mx-auto flex max-w-[1290px] items-center justify-between px-4 py-8">
+          <img src="/images/wk-positive.svg" alt="Wolters Kluwer Deutschland GmbH" className="h-[30px]" />
+          <p>When you have to be right</p>
+        </div>
+        <div className="bg-ink">
+          <nav className="mx-auto flex max-w-[1290px] flex-wrap gap-x-5 gap-y-2 px-8 py-4">{legal.map(([l, h]) => <a key={l} href={h} className="hover:text-primary">{l}</a>)}</nav>
         </div>
       </footer>
     </div>
   );
 }
 
+function Select({ label, options, defaultValue }: { label: string; options: string[]; defaultValue?: string }) {
+  return (
+    <label className="relative flex-1">
+      <select aria-label={label} defaultValue={defaultValue} className="h-9 w-full appearance-none bg-background px-8 text-center text-foreground">{options.map((o) => <option key={o}>{o}</option>)}</select>
+      <ChevronDown className="pointer-events-none absolute right-3 top-2 size-5 text-primary" />
+    </label>
+  );
+}
+function AuthorBand({ author }: { author: Author }) {
+  return (
+    <div className="mt-4 flex items-center gap-4 bg-band px-8 py-4">
+      <img src={author.img} alt={author.name} className="size-[75px] rounded-full border border-ink object-cover" />
+      <p>{author.published === false ? "" : "Veröffentlicht von "}{author.title ?? "Rechtsanwalt"} <a href="#" className="text-primary">{author.name}</a> aus {author.city}</p>
+    </div>
+  );
+}
+function FootCol({ icon, title, children }: { icon: ReactNode; title: string; children: ReactNode }) {
+  return (
+    <div className="px-5">
+      <p className="mb-3 flex items-center gap-3 text-sm uppercase">{icon}{title}</p>
+      <div className="space-y-1.5 pl-7">{children}</div>
+    </div>
+  );
+}
 function Box({ icon, title, children }: { icon: ReactNode; title: string; children: ReactNode }) {
   return (
     <div>
