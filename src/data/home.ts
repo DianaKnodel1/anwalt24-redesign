@@ -1,0 +1,36 @@
+export const cities = [
+  { name: "Berlin", count: 387 },
+  { name: "München", count: 318 },
+  { name: "Hamburg", count: 285 },
+  { name: "Köln", count: 173 },
+  { name: "Frankfurt am Main", count: 159 },
+];
+export const authors = [
+  { name: "Arthur Wilms", city: "Frankfurt" },
+  { name: "Martin Wehrmann", city: "Hannover" },
+  { name: "Dr. jur. Marc Maisch", city: "München" },
+  { name: "Anna O. Orlowa, LL.M.", city: "Esslingen" },
+  { name: "Jochen Resch", city: "Berlin" },
+];
+export const facts = ["4.627 Rechtsanwälte", "2.435 Fachanwälte", "50.905 Fachartikel"];
+export const fields = ["Alle Rechtsgebiete", "Arbeitsrecht", "Architektenrecht", "Bankrecht", "Baurecht", "Erbrecht", "Familienrecht", "IT-Recht", "Kapitalanlagerecht", "Mietrecht", "Sozialrecht", "Steuerrecht", "Strafrecht", "Verkehrsrecht", "Versicherungsrecht", "Vertragsrecht", "Verwaltungsrecht", "Wirtschaftsrecht"];
+export const navItems = ["Anwaltssuche", "Kartensuche", "Fachanwälte", "Fachartikel", "Gesetze", "Urteile", "Rechtswörterbuch"];
+const a = "/images/articles/";
+const W = { name: "Arthur Wilms", city: "Frankfurt", img: "/images/lawyers/ckf_2025_0007.jpg" };
+const M = { name: "Martin Wehrmann", city: "Hannover", img: "/images/lawyers/mw.jpg" };
+const O = { name: "Anna O. Orlowa, LL.M.", city: "Esslingen", img: "/images/lawyers/img_5223.jpeg" };
+const K = { name: "Konstantin Keller", city: "Berlin", img: "/images/lawyers/profilbild_anwalt_konstantin_keller.png" };
+const D = { name: "Rechtsanwalt", city: "Hamburg", img: "/images/lawyers/dsc08228_0.jpg" };
+export const articles = [
+  { title: "Keezuno – Erfahrungen und Warnung", field: "Bankrecht", reads: 0, img: a + "thema_anlagebetrug_45.png", text: "Keezuno Erfahrungen & Bewertungen: Vorsicht vor dieser Plattform! Unsere Anwälte kennen die Maschen und helfen Geschädigten.", author: K },
+  { title: "Kervion – Seriös? Unser Erfahrungsbericht", field: "Bankrecht", reads: 0, img: a + "thema_anlagebetrug_44.png", text: "Kervion Fake oder echt? Unsere Anwälte warnen vor dieser Plattform. Betroffene Anleger erhalten rechtliche Hilfe.", author: K },
+  { title: "Wie seriös ist Akura Capital? BaFin-Warnung vom 25.11.", field: "Britisches Recht (GB)", reads: 1, img: a + "akura-capital-bafin-warnung-rechtsanwaeltin-orlowa.jpg", text: "BaFin-Warnung vom 25.11.2026: Akura Capital bietet auf akuracapital.ltd laut Aufsicht Krypto-Dienste ohne Erlaubnis an. So sichern Sie Ihre Zahlungen.", author: O },
+  { title: "Erfahrungen mit Krvion: BaFin warnt vor krvion.com", field: "Kapitalanlagerecht", reads: 0, img: a + "krvion-com-bafin-warnung-rechtsanwaeltin-orlowa.jpg", text: "BaFin-Warnung vom 25.11.2026: krvion.com bietet laut Aufsicht Krypto- und Wertpapierdienste ohne Erlaubnis an. Was Anleger jetzt prüfen.", author: O },
+  { title: "vermögenswert24.de: BaFin warnt vor unerlaubten Finanzgeschäften", field: "Kapitalanlagerecht", reads: 5, img: a + "kapitalanlagerecht.jpg", text: "", author: D },
+  { title: "Multitalent Investment II GmbH: BaFin ordnet Einstellung an", field: "Kapitalanlagerecht", reads: 1, img: a + "kapitalanlagerecht.jpg", text: "Multitalent Investment II GmbH: BaFin ordnet Einstellung und Abwicklung des Einlagengeschäfts an – welche Rechte haben Anleger?", author: D },
+  { title: "12 Ventures (trade.12-ventures.online): Betrug? AFM & FINMA warnen", field: "Internationales Wirtschaftsrecht", reads: 4, img: a + "anwalt24_trading_betrug_1349.jpg", text: "", author: M },
+  { title: "Fake Kairos Bridge (kairosbridge-ag.com) Betrug? FINMA warnt", field: "Internationales Wirtschaftsrecht", reads: 4, img: a + "anwalt24_trading_betrug_1348.jpg", text: "kairosbridge-ag.com Betrug? FINMA warnt – Erfahrungen, Auszahlung und Geld zurück bei der falschen Kairos-Bridge-Seite", author: M },
+  { title: "Zestrend – Betrug? Erfahrungen mit webtrader.zes2.com", field: "IT-Recht", reads: 1, img: a + "wilms_portrait_modern_102.jpg", text: "Zestrend – Betrug? Erfahrungen mit webtrader.zes2.com", author: W },
+  { title: "XenoCrypt Exchange – Betrug? Erfahrungen mit xenocryptexchange.com", field: "Strafrecht", reads: 3, img: a + "wilms_portrait_modern_102.jpg", text: "XenoCrypt Exchange – Betrug? Erfahrungen mit xenocryptexchange.com", author: W },
+];
+export const benefits = ["Über 80.000 potenzielle Mandanten monatlich", "Werbewirksame Darstellung Ihrer Kanzlei", "Gezielte regionale Kanzleiwerbung", "Reichweitensteigerung durch eigene Fachartikel"];
