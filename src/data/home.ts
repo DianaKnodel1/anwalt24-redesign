@@ -1,18 +1,18 @@
 export const cities = [
-  { name: "Berlin", count: 387 },
-  { name: "München", count: 318 },
-  { name: "Hamburg", count: 285 },
-  { name: "Köln", count: 173 },
-  { name: "Frankfurt am Main", count: 159 },
+  { name: "Berlin", count: 387, slug: "berlin" },
+  { name: "München", count: 318, slug: "muenchen" },
+  { name: "Hamburg", count: 285, slug: "hamburg" },
+  { name: "Köln", count: 173, slug: "koeln" },
+  { name: "Frankfurt am Main", count: 159, slug: "frankfurt-am-main" },
 ];
 export const authors = [
-  { name: "Arthur Wilms", city: "Frankfurt" },
-  { name: "Martin Wehrmann", city: "Hannover" },
-  { name: "Dr. jur. Marc Maisch", city: "München" },
-  { name: "Anna O. Orlowa, LL.M.", city: "Esslingen" },
-  { name: "Jochen Resch", city: "Berlin" },
+  { slug: "arthur-wilms", citySlug: "frankfurt-am-main", name: "Arthur Wilms", city: "Frankfurt" },
+  { slug: "martin-wehrmann", citySlug: "hannover", name: "Martin Wehrmann", city: "Hannover" },
+  { slug: "dr-jur-marc-maisch", citySlug: "muenchen", name: "Dr. jur. Marc Maisch", city: "München" },
+  { slug: "anna-o-orlowa-llm-0", citySlug: "esslingen-am-neckar", name: "Anna O. Orlowa, LL.M.", city: "Esslingen" },
+  { slug: "jochen-resch-1", citySlug: "berlin", name: "Jochen Resch", city: "Berlin" },
 ];
-export const facts = ["4.627 Rechtsanwälte", "2.435 Fachanwälte", "50.905 Fachartikel"];
+export const facts = [["4.627 Rechtsanwälte", "/anwaltssuche"], ["2.435 Fachanwälte", "/anwaltssuche#specialization"], ["50.905 Fachartikel", "/fachartikel"]];
 export const fields = ["Alle Rechtsgebiete", "Arbeitsrecht", "Architektenrecht", "Bankrecht", "Baurecht", "Erbrecht", "Familienrecht", "IT-Recht", "Kapitalanlagerecht", "Mietrecht", "Sozialrecht", "Steuerrecht", "Strafrecht", "Verkehrsrecht", "Versicherungsrecht", "Vertragsrecht", "Verwaltungsrecht", "Wirtschaftsrecht"];
 export const navItems = ["Anwaltssuche", "Kartensuche", "Fachanwälte", "Fachartikel", "Gesetze", "Urteile", "Rechtswörterbuch"];
 const a = "/images/articles/";
@@ -38,3 +38,5 @@ export type Author = { name: string; city: string; img: string; title?: string; 
 export const footerLawyer = [["Profile", "https://www.anwalt24.de/info/fuer-rechtsanwaelte"], ["Zubuchbare Optionen", "https://www.anwalt24.de/info/optionen"]];
 export const footerCompany = [["Über uns", "https://www.anwalt24.de/info/ueber-uns"], ["Downloads", "https://www.anwalt24.de/info/downloads"], ["Anwalts- und Gerichtskosten", "https://www.anwalt24.de/info/gebuehrenliste-anwaltsgebuehren-gerichtskosten"], ["Wie finde ich einen guten Anwalt?", "https://www.anwalt24.de/info/wie-finde-ich-einen-guten-anwalt"]];
 export const legal = [["Service- & Hilfeportal", "https://hilfe.wolterskluwer.de/"], ["Datenschutz", "https://www.anwalt24.de/info/datenschutz"], ["AGB", "https://www.anwalt24.de/info/agb"], ["Nutzungsvorbehalt", "https://www.anwalt24.de/nutzungsvorbehalt"], ["Impressum von anwalt24", "https://www.anwalt24.de/info/impressum"], ["Informationen zum DSA", "https://www.anwalt24.de/info/informationen-zum-dsa"], ["Cookie-Einstellungen", "#"]];
+export const SITE = "https://www.anwalt24.de";
+export const articleLinks: [string, string, string][] = [["/fachartikel/bankrecht/69266","/fachartikel/bankrecht","/anwalt/dr-konstantin-keller-llm"],["/fachartikel/bankrecht/69265","/fachartikel/bankrecht","/anwalt/dr-konstantin-keller-llm"],["/fachartikel/britisches-recht-gb/69264","/fachartikel/britisches-recht-gb","/anwalt/anna-o-orlowa-llm-0"],["/fachartikel/kapitalanlagerecht/69263","/fachartikel/kapitalanlagerecht","/anwalt/anna-o-orlowa-llm-0"],["/fachartikel/kapitalanlagerecht/69262","/fachartikel/kapitalanlagerecht","/anwalt/knut-oelschig-0"],["/fachartikel/kapitalanlagerecht/69261","/fachartikel/kapitalanlagerecht","/anwalt/knut-oelschig-0"],["/fachartikel/internationales-wirtschaftsrecht/69260","/fachartikel/internationales-wirtschaftsrecht","/anwalt/martin-wehrmann"],["/fachartikel/internationales-wirtschaftsrecht/69259","/fachartikel/internationales-wirtschaftsrecht","/anwalt/martin-wehrmann"],["/fachartikel/it-recht/69258","/fachartikel/it-recht","/anwalt/arthur-wilms"],["/fachartikel/strafrecht/69257","/fachartikel/strafrecht","/anwalt/arthur-wilms"]];
