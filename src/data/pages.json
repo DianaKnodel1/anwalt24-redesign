@@ -1,0 +1,2232 @@
+{
+ "gesetze": {
+  "filters": [
+   {
+    "title": "Herkunft",
+    "items": [
+     {
+      "label": "Rechtsvorschriften",
+      "href": "https://www.anwalt24.de/gesetze?query=",
+      "sub": false
+     },
+     {
+      "label": "Landesrecht Baden-Württemberg",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_BW",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Bayern",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_BY",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Berlin",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_BE",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Brandenburg",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_BB",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Bremen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_HB",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Hamburg",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_HH",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Hessen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_HE",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Mecklenburg-Vorpommern",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_MV",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Niedersachsen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_NI",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Nordrhein-Westfalen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_NW",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Rheinland-Pfalz",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_RP",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Saarland",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_SL",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Sachsen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_SN",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Sachsen-Anhalt",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_ST",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Schleswig-Holstein",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_SH",
+      "sub": true
+     },
+     {
+      "label": "Landesrecht Thüringen",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_TH",
+      "sub": true
+     },
+     {
+      "label": "Rechtsnormen Bund",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_BU",
+      "sub": true
+     },
+     {
+      "label": "Rechtsnormen International",
+      "href": "https://www.anwalt24.de/gesetze?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsvorschriften_Int",
+      "sub": true
+     }
+    ]
+   },
+   {
+    "title": "Rechtsgebiet",
+    "items": [
+     {
+      "label": "Arbeitsrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_a1fc1ccc-1ad9-3439-8bb4-169ba896a332",
+      "sub": false
+     },
+     {
+      "label": "Sozialrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_0200632d-4480-3d21-bf6a-0fe5f2aa2479",
+      "sub": false
+     },
+     {
+      "label": "Staats- & Verfassungsrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_f26ecc11-6a65-3f24-b38f-409ecb8a4ef9",
+      "sub": false
+     },
+     {
+      "label": "Steuerrecht & Finanzwesen",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_5af839b0-e11d-37fb-9d6d-9afdcfcdc7a4",
+      "sub": false
+     },
+     {
+      "label": "Straf- & Ordnungswidrigkeitenrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_c44717a9-cb3d-3c4b-b174-8d8369735050",
+      "sub": false
+     },
+     {
+      "label": "Verwaltungsrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_42ee0125-084e-3f4c-85bd-1a7691fcfcce",
+      "sub": false
+     },
+     {
+      "label": "Wirtschaftsrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_b0ec55d4-f166-3d6a-a49c-0acf4280323f",
+      "sub": false
+     },
+     {
+      "label": "Zivilrecht & Zivilprozessrecht",
+      "href": "https://www.anwalt24.de/gesetze?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_cb313457-2395-3a5d-98f1-ab276a24c42c",
+      "sub": false
+     }
+    ]
+   }
+  ],
+  "intro": [
+   "Ihr Rechtsanwalt muss die meisten Gesetzestexte kennen und logisch miteinander in Verbindung setzen können, um Sie optimal zu beraten und Ihnen zu Ihrem guten Recht zu verhelfen. Anwalt24 hat seine kostenfrei zur Verfügung gestellten Rechtsvorschriften umfassend erweitert. Hier können Sie ca. 850 bundesrechtliche Gesetzestexte und Berufsordnungen und jeweils ca. 100 der wichtigsten landesrechtlichen Vorschriften aller 16 Bundesländer einsehen und durchsuchen.",
+   "Die wichtigsten Gesetzestexte und Berufsordnungen können Sie direkt über die Links auf dieser Seite aufrufen."
+  ],
+  "items": [
+   {
+    "title": "§ 31 BDSG (weggefallen)",
+    "href": "https://www.anwalt24.de/gesetze/bdsg-2/31",
+    "excerpt": "§ 31 BDSG Bibliographie Titel Bundesdatenschutzgesetz (BDSG) Amtliche Abkürzung BDSG Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 204-4 (weggefallen)"
+   },
+   {
+    "title": "§ 37a BDSG, Scoring",
+    "href": "https://www.anwalt24.de/gesetze/bdsg-2/37a",
+    "excerpt": "§ 37a BDSG - Scoring Bibliographie Titel Bundesdatenschutzgesetz (BDSG) Amtliche Abkürzung BDSG Normtyp GesetzNormgeber Bund Gliederungs-Nr. 204-4 (1) Das Recht gemäß Artikel 22 Absatz 1 der Verordnung (EU) 2016/679 , keiner ausschließlich auf einer automatisierten Verarbeitung beruhenden Entscheidung unterworfen zu werden, besteht über die in Artikel 22 Absatz 2 Buchstabe a und c der Verordnung (EU)"
+   },
+   {
+    "title": "§ 356b BGB, Widerrufsrecht bei Verbraucherdarlehensverträgen",
+    "href": "https://www.anwalt24.de/gesetze/bgb/356b",
+    "excerpt": "§ 356b BGB - Widerrufsrecht bei Verbraucherdarlehensverträgen Bibliographie Titel Bürgerliches Gesetzbuch (BGB)    Amtliche Abkürzung BGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) Die Widerrufsfrist beginnt auch nicht, bevor der Darlehensgeber dem Darlehensnehmer eine für diesen bestimmte Vertragsurkunde, den schriftlichen Antrag des Darlehensnehmers oder eine Abschrift der Vertragsurkunde oder"
+   },
+   {
+    "title": "§ 358 BGB, Mit dem widerrufenen Vertrag verbundener Vertrag",
+    "href": "https://www.anwalt24.de/gesetze/bgb/358",
+    "excerpt": "§ 358 BGB - Mit dem widerrufenen Vertrag verbundener Vertrag Bibliographie Titel Bürgerliches Gesetzbuch (BGB)    Amtliche Abkürzung BGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) Hat der Verbraucher seine auf den Abschluss eines Vertrags über die Lieferung einer Ware oder die Erbringung einer anderen Leistung durch einen Unternehmer gerichtete Willenserklärung wirksam widerrufen, so ist er auch an"
+   },
+   {
+    "title": "§ 359 BGB, Einwendungen bei verbundenen Verträgen",
+    "href": "https://www.anwalt24.de/gesetze/bgb/359",
+    "excerpt": "§ 359 BGB - Einwendungen bei verbundenen Verträgen Bibliographie Titel Bürgerliches Gesetzbuch (BGB)    Amtliche Abkürzung BGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) 1 Der Verbraucher kann die Rückzahlung des Darlehens verweigern, soweit Einwendungen aus dem verbundenen Vertrag ihn gegenüber dem Unternehmer, mit dem er den verbundenen Vertrag geschlossen hat, zur Verweigerung seiner"
+   },
+   {
+    "title": "§ 496 BGB, Einwendungsverzicht, Wechsel- und Scheckverbot",
+    "href": "https://www.anwalt24.de/gesetze/bgb/496",
+    "excerpt": "§ 496 BGB - Einwendungsverzicht, Wechsel- und Scheckverbot Bibliographie Titel Bürgerliches Gesetzbuch (BGB)    Amtliche Abkürzung BGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) Eine Vereinbarung, durch die der Darlehensnehmer auf das Recht verzichtet, Einwendungen, die ihm gegenüber dem Darlehensgeber zustehen, gemäß § 404 einem Abtretungsgläubiger entgegenzusetzen oder eine ihm gegen den"
+   },
+   {
+    "title": "§ 505 BGB, Geduldete Überziehung",
+    "href": "https://www.anwalt24.de/gesetze/bgb/505",
+    "excerpt": "§ 505 BGB - Geduldete Überziehung Bibliographie Titel Bürgerliches Gesetzbuch (BGB)     Amtliche AbkürzungBGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) 1 Vereinbart ein Unternehmer in einem Vertrag mit einem Verbraucher über ein laufendes Konto ohne eingeräumte Überziehungsmöglichkeit ein Entgelt für den Fall, dass er eine Überziehung des Kontos duldet, müssen die Angaben nach Artikel 247"
+   },
+   {
+    "title": "§ 506 BGB, Zahlungsaufschub, sonstige Finanzierungshilfe",
+    "href": "https://www.anwalt24.de/gesetze/bgb/506",
+    "excerpt": "§ 506 BGB - Zahlungsaufschub, sonstige Finanzierungshilfe Bibliographie Titel Bürgerliches Gesetzbuch (BGB)    Amtliche Abkürzung BGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) 1 Die für Allgemein-Verbraucherdarlehensverträge geltenden Vorschriften der §§ 358 bis 360 , 491a bis 502 , 505a bis 505e und 511 sind mit Ausnahme des § 492 Absatz 4 und vorbehaltlich der Absätze 3 und 4 auf Verträge"
+   },
+   {
+    "title": "§ 507 BGB, Teilzahlungsgeschäfte",
+    "href": "https://www.anwalt24.de/gesetze/bgb/507",
+    "excerpt": "§ 507 BGB - Teilzahlungsgeschäfte Bibliographie Titel Bürgerliches Gesetzbuch (BGB)     Amtliche AbkürzungBGB Normtyp Gesetz Normgeber Bund Gliederungs-Nr. 400-2 (1) § 494 Abs. 1 bis 3 und 6 Satz 2 zweiter Halbsatz ist auf Teilzahlungsgeschäfte nicht anzuwenden"
+   },
+   {
+    "title": "Art. 247a EGBGB, Allgemeine Pflichten bei Verbraucherdarlehensverträgen, Verträgen über Finanzierungshilfen und deren Vermittlung",
+    "href": "https://www.anwalt24.de/gesetze/egbgb/247a",
+    "excerpt": "Art. 247a EGBGB - Allgemeine Pflichten bei Verbraucherdarlehensverträgen, Verträgen über Finanzierungshilfen und deren VermittlungBibliographie Titel Einführungsgesetz zum Bürgerlichen Gesetzbuche Redaktionelle Abkürzung EGBGB Normtyp Gesetz"
+   }
+  ],
+  "introTitle": "Suche in Gesetzen",
+  "title": "Gesetze",
+  "count": "Über 142.126 Gesetzestexte sind in der Datenbank verfügbar."
+ },
+ "urteile": {
+  "filters": [
+   {
+    "title": "Herkunft",
+    "items": [
+     {
+      "label": "Rechtsprechung",
+      "href": "https://www.anwalt24.de/urteile?query=",
+      "sub": false
+     },
+     {
+      "label": "Volltextdokument",
+      "href": "https://www.anwalt24.de/urteile?query=&publicationtype=publicationform-ats-filter%21ATS_Rechtsprechung_Volltext",
+      "sub": true
+     }
+    ]
+   },
+   {
+    "title": "Rechtsgebiet",
+    "items": [
+     {
+      "label": "Arbeitsrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_a1fc1ccc-1ad9-3439-8bb4-169ba896a332",
+      "sub": false
+     },
+     {
+      "label": "Sozialrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_0200632d-4480-3d21-bf6a-0fe5f2aa2479",
+      "sub": false
+     },
+     {
+      "label": "Staats- & Verfassungsrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_f26ecc11-6a65-3f24-b38f-409ecb8a4ef9",
+      "sub": false
+     },
+     {
+      "label": "Steuerrecht & Finanzwesen",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_5af839b0-e11d-37fb-9d6d-9afdcfcdc7a4",
+      "sub": false
+     },
+     {
+      "label": "Straf- & Ordnungswidrigkeitenrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_c44717a9-cb3d-3c4b-b174-8d8369735050",
+      "sub": false
+     },
+     {
+      "label": "Verwaltungsrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_42ee0125-084e-3f4c-85bd-1a7691fcfcce",
+      "sub": false
+     },
+     {
+      "label": "Wirtschaftsrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_b0ec55d4-f166-3d6a-a49c-0acf4280323f",
+      "sub": false
+     },
+     {
+      "label": "Zivilrecht & Zivilprozessrecht",
+      "href": "https://www.anwalt24.de/urteile?query=&lawtaxonomy=lawtaxonomy-ats-filter%21ATS_cb313457-2395-3a5d-98f1-ab276a24c42c",
+      "sub": false
+     }
+    ]
+   }
+  ],
+  "intro": [
+   "Neben den Gesetzestexten sind die Urteile der Gerichte zu konkreten Rechtsfragen und Rechtsstreitigkeiten die primäre Quelle rechtsanwaltlicher Tätigkeit in Deutschland. Grundsatzentscheidungen zu bestimmten rechtlichen Fragestellungen haben oftmals im Sinne der allgemeinen Rechtssicherheit direkten oder indirekten Einfluss auf anhängige Verfahren zu ähnlich gelagerten Rechtsstreitigkeiten, auch wenn in Deutschland Entscheidungen der Gerichte sehr wohl von vergleichbaren Entscheidungen anderer Gerichte (auch der obersten Bundesgerichte) abweichen können.",
+   "Anwalt24 stellt Ihnen als einziges Anwaltsverzeichnis in Deutschland eine umfangreiche Sammlung aktueller bundesgerichtlicher Entscheidungen kostenlos zur Verfügung.",
+   "Damit erhalten Sie Zugriff auf aktuelle und relevante Entscheidungen folgender Gerichte."
+  ],
+  "items": [
+   {
+    "title": "BGH, 17.11.2026 - VIII ZR 180/26",
+    "href": "https://www.anwalt24.de/browse/document/8920d623-44a5-43b1-bfe2-a6ce41abf7ea",
+    "excerpt": "Bundesgerichtshof Beschl. v. 17.11.2026, Az.: VIII ZR 180/26 Bibliographie Gericht BGH Datum 17.11.2026 AktenzeichenVIII ZR 180/26 Entscheidungsform Beschluss Referenz WKRS 2026, 26233 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:171126BVIIIZR180.26.0"
+   },
+   {
+    "title": "BVerfG, 16.11.2026 - 1 BvR 1803/22, 1 BvR 2058/22, 1 BvR 2234/22 - Bezugsverträge Telekommunikationsdienste",
+    "href": "https://www.anwalt24.de/urteile/bverfg/2026-11-16/1-bvr-1803_22--1-bvr-2058_22--1-bvr-2234_22",
+    "excerpt": "Bundesverfassungsgericht Beschl. v. 16.11.2026, Az.: 1 BvR 1803/22, 1 BvR 2058/22, 1 BvR 2234/22 Bezugsverträge TelekommunikationsdiensteBibliographie Gericht BVerfG Datum 16.11.2026 Aktenzeichen 1 BvR 1803/22, 1 BvR 2058/22, 1 BvR 2234/22 Entscheidungsform"
+   },
+   {
+    "title": "BSG, 14.11.2026 - B 1 KR 22/25 R - Bewilligung eines höheren Festzuschusses für eine Zahnersatzbehandlung; Ermessensspielraum der Krankenkassen für die Entscheidung",
+    "href": "https://www.anwalt24.de/browse/document/d29dfc28-555c-4ee8-85f1-df330140a696",
+    "excerpt": "Bundessozialgericht Beschl. v. 14.11.2026, Az.: B 1 KR 22/25 R Bewilligung eines höheren Festzuschusses für eine Zahnersatzbehandlung; Ermessensspielraum der Krankenkassen für die EntscheidungBibliographie Gericht BSG Datum 14.11.2026 Aktenzeichen B 1 KR 22/25 R Entscheidungsform Beschluss Referenz WKRS 2026, 26421"
+   },
+   {
+    "title": "BGH, 11.11.2026 - 1 StR 383/26",
+    "href": "https://www.anwalt24.de/browse/document/a7c53020-2bc8-4076-8fee-6d6c087b7848",
+    "excerpt": "Bundesgerichtshof Beschl. v. 11.11.2026, Az.: 1 StR 383/26 Bibliographie Gericht BGH Datum 11.11.2026 Aktenzeichen1 StR 383/26 Entscheidungsform Beschluss Referenz WKRS 2026, 26314 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:111126B1STR383.26.0"
+   },
+   {
+    "title": "BGH, 11.11.2026 - 5 StR 284/26",
+    "href": "https://www.anwalt24.de/browse/document/69048801-16a4-4503-958b-c4cd1c226d85",
+    "excerpt": "Bundesgerichtshof Beschl. v. 11.11.2026, Az.: 5 StR 284/26 Bibliographie Gericht BGH Datum 11.11.2026 Aktenzeichen5 StR 284/26 Entscheidungsform Beschluss Referenz WKRS 2026, 26229 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:111126B5STR284.26.0"
+   },
+   {
+    "title": "BGH, 10.11.2026 - I ZB 104/25",
+    "href": "https://www.anwalt24.de/urteile/bgh/2026-11-10/i-zb-104_25",
+    "excerpt": "Bundesgerichtshof Beschl. v. 10.11.2026, Az.: I ZB 104/25 Bibliographie Gericht BGH Datum 10.11.2026 AktenzeichenI ZB 104/25 Entscheidungsform Beschluss Referenz WKRS 2026, 25769 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:101126BIZB104.25.0"
+   },
+   {
+    "title": "BGH, 10.11.2026 - I ZB 105/25",
+    "href": "https://www.anwalt24.de/urteile/bgh/2026-11-10/i-zb-105_25",
+    "excerpt": "Bundesgerichtshof Beschl. v. 10.11.2026, Az.: I ZB 105/25 Bibliographie Gericht BGH Datum 10.11.2026 AktenzeichenI ZB 105/25 Entscheidungsform Beschluss Referenz WKRS 2026, 25770 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:101126BIZB105.25.0"
+   },
+   {
+    "title": "BGH, 10.11.2026 - VI ZR 74/25",
+    "href": "https://www.anwalt24.de/browse/document/75584583-5166-47d8-9830-e6780beb2274",
+    "excerpt": "Bundesgerichtshof Beschl. v. 10.11.2026, Az.: VI ZR 74/25 Bibliographie Gericht BGH Datum 10.11.2026 AktenzeichenVI ZR 74/25 Entscheidungsform Beschluss Referenz WKRS 2026, 26316 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:101126BVIZR74.25.0"
+   },
+   {
+    "title": "BGH, 09.11.2026 - VIII ZB 55/23",
+    "href": "https://www.anwalt24.de/browse/document/81568c8e-3bd4-4a83-a8c9-69bcde52bf17",
+    "excerpt": "Bundesgerichtshof Beschl. v. 09.11.2026, Az.: VIII ZB 55/23 Bibliographie Gericht BGH Datum 09.11.2026 AktenzeichenVIII ZB 55/23 Entscheidungsform Beschluss Referenz WKRS 2026, 26315 Entscheidungsname [keine Angabe] ECLI ECLI:DE:BGH:2026:091126BVIIIZB55.23.0"
+   },
+   {
+    "title": "BGH, 06.11.2026 - I ZB 58/25 - Festsetzung des Werts des Gegenstands der anwaltlichen Tätigkeit im Rechtsbeschwerdeverfahren",
+    "href": "https://www.anwalt24.de/urteile/bgh/2026-11-06/i-zb-58_25",
+    "excerpt": "Bundesgerichtshof Beschl. v. 06.11.2026, Az.: I ZB 58/25 Festsetzung des Werts des Gegenstands der anwaltlichen Tätigkeit im RechtsbeschwerdeverfahrenBibliographie Gericht BGH Datum 06.11.2026 Aktenzeichen I ZB 58/25 Entscheidungsform Beschluss Referenz WKRS 2026, 25925"
+   }
+  ],
+  "introTitle": "Suchen in Gerichtsbeschlüssen",
+  "title": "Gerichtsbeschlüsse",
+  "count": "Über 510.356 bundesgerichtliche Entscheidungen in der Datenbank verfügbar."
+ },
+ "lexikon": {
+  "filters": [
+   {
+    "title": "Rechtslexikon mit über 3.000 Fachbegriffen, Definitionen und Erläuterungen",
+    "items": []
+   }
+  ],
+  "intro": [],
+  "items": [
+   {
+    "title": "Zum Werk",
+    "href": "https://www.anwalt24.de/browse/document/15283bd7-ea22-386c-8f39-002eca95f63e",
+    "excerpt": ""
+   },
+   {
+    "title": "Bestandsschutz",
+    "href": "https://www.anwalt24.de/browse/document/53bd22d3-ef2b-34db-9769-389886f29c81",
+    "excerpt": ""
+   },
+   {
+    "title": "Deklaratorische Wirkung",
+    "href": "https://www.anwalt24.de/browse/document/fb08b831-64ae-3624-9f2a-f1d9e9bc90f5",
+    "excerpt": "Deklaratorische Wirkung   Normen   Gesetzlich nicht geregelt.   Information   Im Gegensatz zur Konstitutivwirkung wird durch eine deklaratorische Wirkung das Bestehen eines Rechts oder eines Rechtsverhältnisses nur festgestellt, bezeugt oder klargestellt.Beispiele aus dem Recht des öffentlichen Dienstes: Entgeltgruppe im Arbeitsvertrag des öffentlichen Dienstes:"
+   },
+   {
+    "title": "Postulationsfähigkeit",
+    "href": "https://www.anwalt24.de/browse/document/28054785-ccc7-3a15-96ef-59ba790b0263",
+    "excerpt": ""
+   },
+   {
+    "title": "Prozessvollmacht",
+    "href": "https://www.anwalt24.de/browse/document/13e82b53-7a4e-39b6-b6d5-81bc9e95b0fa",
+    "excerpt": ""
+   },
+   {
+    "title": "Gebührenstreitwert - Arbeitsrecht",
+    "href": "https://www.anwalt24.de/browse/document/cd188a15-c999-373c-ba09-94c2a82054bf",
+    "excerpt": ""
+   },
+   {
+    "title": "Gebührenstreitwert - einzelne Rechtsgebiete",
+    "href": "https://www.anwalt24.de/browse/document/a488a9a9-32be-3847-9d39-bca767ebbda9",
+    "excerpt": ""
+   },
+   {
+    "title": "Rechtsanwaltsvergütung - Gerichtliche Tätigkeit",
+    "href": "https://www.anwalt24.de/browse/document/caa03f3f-946e-30bd-95bf-2dfe49fcea31",
+    "excerpt": "Rechtsanwaltsvergütung - Gerichtliche Tätigkeit   Normen   Nrn. 3100 ff. Vergütungsverzeichnis zum RVG   Information  1 Allgemein Die Vergütung für die gerichtliche Tätigkeit des Rechtsanwalts unterteilt sich in allen Instanzen in"
+   },
+   {
+    "title": "Verkehrsunfall - Rechtsanwaltsgebühren",
+    "href": "https://www.anwalt24.de/browse/document/04e42e31-c82e-3d5c-a50c-193d4cebf55b",
+    "excerpt": "Verkehrsunfall - Rechtsanwaltsgebühren   Normen   Gesetzlich nicht geregelt.   Information   1 Unterschiedliche MandatsgrundlagenDie Vertretung eines Geschädigten im Rahmen der Geltendmachung von Unfallschäden kann sowohl in der Form von Schadensersatz gegen die gegnerische Haftpflichtversicherung erfolgen als auch in der Form der Vertretung des Mandanten und Deckung der Kosten durch ihn selbst oder seine"
+   },
+   {
+    "title": "Anwaltsnotar",
+    "href": "https://www.anwalt24.de/browse/document/f7ba5154-1a5f-35a1-b522-1d4c31b4c76d",
+    "excerpt": ""
+   }
+  ],
+  "introTitle": "Suche",
+  "title": "Rechtswörterbuch",
+  "count": "Rechtslexikon mit über 3.210 Fachbegriffen, Definitionen und Erläuterungen."
+ },
+ "fachanwaelte": {
+  "blocks": [
+   {
+    "h": "Wann brauchen Sie einen Fachanwalt?",
+    "p": [
+     "Alle Mandanten mit einem schwierigen Rechtsproblem können sich für ein Fachgespräch an einen Fachanwalt wenden. Es ist empfehlenswert, einen Fachanwalt immer dann zu wählen, wenn es sich um einen komplizierten und komplexen Fall, eine außergewöhnliche Sachlage oder ein eher spezielles Rechtsgebiet der Fachanwaltschaften handelt.",
+     "In täglichen Angelegenheiten können viele Bürger in Berührung mit einer juristischen Beratung in den Fachgebieten aus dem Arbeitsrecht, Familienrecht, Verkehrsrecht oder Miet-und Wohnungseigentumsrecht kommen. Eine ungerecht erhaltene Kündigung, die Scheidung oder Streit mit den Nachbarn sind keine angenehmen Situationen. Auch diese Probleme kann man als Rechtssuchender mit dem passenden Fachanwalt klären."
+    ]
+   },
+   {
+    "h": "Fortbildungsverpflichtung",
+    "p": [
+     "Für Rechstanwälte mit einem Fachanwaltstitel besteht die Pflicht, sich im Umgang von zehn Stunden pro Jahr in Ihrem Fachgebiet fortzubilden. Die Nachweise darüber sind der Rechtsanwaltskammer unaufgefordert vorzulegen.",
+     "Hier auf anwalt24.de finden Sie für jedes Rechtsgebiet den passenden Fachanwalt. Stellen Sie gerne Kontakt mit den Experten her und lassen Sie sich beraten."
+    ]
+   },
+   {
+    "h": "24 Fachanwaltschaften der Fachanwälte in Übersicht",
+    "p": []
+   }
+  ],
+  "list": [
+   {
+    "label": "Agrarrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-agrarrecht"
+   },
+   {
+    "label": "Arbeitsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-arbeitsrecht"
+   },
+   {
+    "label": "Bank- und Kapitalmarktrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-bank-und-kapitalmarktrecht"
+   },
+   {
+    "label": "Bau- und Architektenrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-bau-und-architektenrecht"
+   },
+   {
+    "label": "Erbrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-erbrecht"
+   },
+   {
+    "label": "Familienrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-familienrecht"
+   },
+   {
+    "label": "Gewerblicher Rechtsschutz",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-gewerblicher-rechtsschutz"
+   },
+   {
+    "label": "Handels- und Gesellschaftsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-handels-und-gesellschaftsrecht"
+   },
+   {
+    "label": "Informationstechnologierecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-informationstechnologierecht"
+   },
+   {
+    "label": "Insolvenzrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-insolvenzrecht"
+   },
+   {
+    "label": "Internationales Wirtschaftsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-internationales-wirtschaftsrecht"
+   },
+   {
+    "label": "Medizinrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-medizinrecht"
+   },
+   {
+    "label": "Miet-und Wohnungseigentumsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-miet-und-wohnungseigentumsrecht"
+   },
+   {
+    "label": "Migrationsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-migrationsrecht"
+   },
+   {
+    "label": "Sozialrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-sozialrecht"
+   },
+   {
+    "label": "Strafrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-strafrecht"
+   },
+   {
+    "label": "Steuerrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-steuerrecht"
+   },
+   {
+    "label": "Transport- und Speditionsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-transport-und-speditionsrecht"
+   },
+   {
+    "label": "Urheber- und Medienrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-urheber-und-medienrecht"
+   },
+   {
+    "label": "Vergaberecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-vergaberecht"
+   },
+   {
+    "label": "Verkehrsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-verkehrsrecht"
+   },
+   {
+    "label": "Versicherungsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-versicherungsrecht"
+   },
+   {
+    "label": "Verwaltungsrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-verwaltungsrecht"
+   },
+   {
+    "label": "Sportrecht",
+    "href": "https://www.anwalt24.de/fachanwaelte/fachanwalt-sportrecht"
+   }
+  ],
+  "intro": [
+   "Rechtsanwälte, die auf einem bestimmten Fachgebiet besondere theoretische Kenntnisse und praktische Erfahrungen nachweisen können, dürfen einen Antrag zur Verleihung des Fachanwaltstitels stellen. Voraussetzung für die Verleihung einer Fachanwaltsbezeichnung ist eine dreijährige Zulassung und Tätigkeit als Anwalt innerhalb der letzten sechs Jahre vor Antragstellung. Jeder Fachanwalt kann laut der Fachanwaltsordnung maximal drei Fachanwaltstitel von den regionalen Rechtsanwaltskammern erwerben. Der Fachanwaltslehrgang zum Fachanwalt bildet einen Vorteil gegenüber Einheitsjuristen: es wird ein größeres Fachwissen auf seinem speziellen Rechtsgebiet erworben und ausgebaut."
+  ],
+  "title": "Fachanwälte: Verleihung einer Fachanwaltsbezeichnung"
+ },
+ "fachartikel": {
+  "articles": [
+   {
+    "img": "/images/articles/thema_anlagebetrug_45.png",
+    "title": "Keezuno – Erfahrungen und Warnung",
+    "href": "https://www.anwalt24.de/fachartikel/bankrecht/69266",
+    "field": "Bankrecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/bankrecht",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "Keezuno Erfahrungen & Bewertungen: Vorsicht vor dieser Plattform! Unsere Anwälte kennen die Maschen und helfen Geschädigten.",
+    "authorImg": "/images/lawyers/profilbild_anwalt_konstantin_keller.png"
+   },
+   {
+    "img": "/images/articles/thema_anlagebetrug_44.png",
+    "title": "Kervion – Seriös? Unser Erfahrungsbericht",
+    "href": "https://www.anwalt24.de/fachartikel/bankrecht/69265",
+    "field": "Bankrecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/bankrecht",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "Kervion Fake oder echt? Unsere Anwälte warnen vor dieser Plattform. Betroffene Anleger erhalten rechtliche Hilfe.",
+    "authorImg": "/images/lawyers/profilbild_anwalt_konstantin_keller.png"
+   },
+   {
+    "img": "/images/articles/akura-capital-bafin-warnung-rechtsanwaeltin-orlowa.jpg",
+    "title": "Wie seriös ist Akura Capital? BaFin-Warnung vom 25.11.",
+    "href": "https://www.anwalt24.de/fachartikel/britisches-recht-gb/69264",
+    "field": "Britisches Recht (GB)",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/britisches-recht-gb",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "BaFin-Warnung vom 25.11.2026: Akura Capital bietet auf akuracapital.ltd laut Aufsicht Krypto-Dienste ohne Erlaubnis an. So sichern Sie Ihre Zahlungen.",
+    "authorImg": "/images/lawyers/dsc08228_0.jpg",
+    "authorTitle": "Rechtsanwältin",
+    "author": "Anna O. Orlowa, LL.M.",
+    "authorHref": "https://www.anwalt24.de/anwalt/anna-o-orlowa-llm-0",
+    "city": "Esslingen",
+    "published": true
+   },
+   {
+    "img": "/images/articles/krvion-com-bafin-warnung-rechtsanwaeltin-orlowa.jpg",
+    "title": "Erfahrungen mit Krvion: BaFin warnt vor krvion.com",
+    "href": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht/69263",
+    "field": "Kapitalanlagerecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "BaFin-Warnung vom 25.11.2026: krvion.com bietet laut Aufsicht Krypto- und Wertpapierdienste ohne Erlaubnis an. Was Anleger jetzt prüfen.",
+    "authorImg": "/images/lawyers/dsc08228_0.jpg",
+    "authorTitle": "Rechtsanwältin",
+    "author": "Anna O. Orlowa, LL.M.",
+    "authorHref": "https://www.anwalt24.de/anwalt/anna-o-orlowa-llm-0",
+    "city": "Esslingen",
+    "published": true
+   },
+   {
+    "img": "/images/articles/kapitalanlagerecht.jpg",
+    "title": "vermögenswert24.de: BaFin warnt vor unerlaubten Finanzgeschäften",
+    "href": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht/69262",
+    "field": "Kapitalanlagerecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht",
+    "date": "25.11.2026",
+    "reads": 4,
+    "text": "vermögenswert24.de: BaFin warnt vor unerlaubten Finanz- und Wertpapierdienstleistungen – Rechtsanwalt Oelschig informiert",
+    "authorImg": "/images/lawyers/img_5223.jpeg"
+   },
+   {
+    "img": "/images/articles/kapitalanlagerecht.jpg",
+    "title": "Multitalent Investment II GmbH: BaFin ordnet Einstellung an",
+    "href": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht/69261",
+    "field": "Kapitalanlagerecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/kapitalanlagerecht",
+    "date": "25.11.2026",
+    "reads": 7,
+    "text": "Multitalent Investment II GmbH: BaFin ordnet Einstellung und Abwicklung des Einlagengeschäfts an – welche Rechte haben Anleger?",
+    "authorImg": "/images/lawyers/img_5223.jpeg"
+   },
+   {
+    "img": "/images/articles/anwalt24_trading_betrug_1349.jpg",
+    "title": "12 Ventures (trade.12-ventures.online): Betrug? AFM & FINMA warnen",
+    "href": "https://www.anwalt24.de/fachartikel/internationales-wirtschaftsrecht/69260",
+    "field": "Internationales Wirtschaftsrecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/internationales-wirtschaftsrecht",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "trade.12-ventures.online Betrug? Doppelte Warnung aus der Schweiz und den Niederlanden – Erfahrungen, Auszahlung, Geld zurück",
+    "authorImg": "/images/lawyers/mw.jpg"
+   },
+   {
+    "img": "/images/articles/anwalt24_trading_betrug_1348.jpg",
+    "title": "Fake Kairos Bridge (kairosbridge-ag.com) Betrug? FINMA warnt",
+    "href": "https://www.anwalt24.de/fachartikel/internationales-wirtschaftsrecht/69259",
+    "field": "Internationales Wirtschaftsrecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/internationales-wirtschaftsrecht",
+    "date": "25.11.2026",
+    "reads": 4,
+    "text": "kairosbridge-ag.com Betrug? FINMA warnt – Erfahrungen, Auszahlung und Geld zurück bei der falschen Kairos-Bridge-Seite",
+    "authorImg": "/images/lawyers/mw.jpg"
+   },
+   {
+    "img": "/images/articles/wilms_portrait_modern_102.jpg",
+    "title": "Zestrend – Betrug? Erfahrungen mit webtrader.zes2.com",
+    "href": "https://www.anwalt24.de/fachartikel/it-recht/69258",
+    "field": "IT-Recht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/it-recht",
+    "date": "25.11.2026",
+    "reads": 7,
+    "text": "Zestrend – Betrug? Erfahrungen mit webtrader.zes2.com",
+    "authorImg": "/images/lawyers/ckf_2025_0007.jpg"
+   },
+   {
+    "img": "/images/articles/wilms_portrait_modern_102.jpg",
+    "title": "XenoCrypt Exchange – Betrug? Erfahrungen mit xenocryptexchange.com",
+    "href": "https://www.anwalt24.de/fachartikel/strafrecht/69257",
+    "field": "Strafrecht",
+    "fieldHref": "https://www.anwalt24.de/fachartikel/strafrecht",
+    "date": "25.11.2026",
+    "reads": 1,
+    "text": "XenoCrypt Exchange – Betrug? Erfahrungen mit xenocryptexchange.com",
+    "authorImg": "/images/lawyers/ckf_2025_0007.jpg"
+   }
+  ],
+  "themes": [
+   {
+    "title": "Thema: Abmahnung und Filesharing",
+    "links": [
+     {
+      "title": "eBay - Abmahnung – Hauptsache richtig reagieren",
+      "href": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing/808",
+      "date": "09.08.2006",
+      "reads": 3734,
+      "teaser": "eBay - Abmahnung - Hauptsache richtig reagieren",
+      "text": "Der Internetmarktplatz eBay wird bei der Online Community immer beliebter, steigende Zugriffszahlen und immer größer werdende Popularität locken immer mehr Interessierte zu eBay. Einfach und schnell ist der Verkauf von Waren über diese Plattform, unerreicht der potentielle Käufermarkt. Doch damit wächst auch der Konkurrenzkampf, es wird mit harten Bandagen gekämpft."
+     },
+     {
+      "title": "Abmahnungen von e-Bay-Shops wg. unzureichender Platzierung der Preisangaben",
+      "href": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing/1573"
+     },
+     {
+      "title": "Abmahnung - was nun?",
+      "href": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing/1941"
+     },
+     {
+      "title": "Problemfeld Serienabmahnung und Anwaltsgebühren – Filesharing und Co.",
+      "href": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing/1974"
+     },
+     {
+      "title": "Telefonnummer in Rückgabebelehrung kein Grund zur Abmahnung, KG Berlin September 2007 RA Sagsöz, BONN",
+      "href": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing/2147"
+     }
+    ],
+    "img": "/images/themes/abmahnung-filesharing.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/abmahnung-und-filesharing"
+   },
+   {
+    "title": "Thema: Aktien, Fonds und Anlegerschutz",
+    "links": [
+     {
+      "title": "DG Fonds – Schadensersatz wegen fehlerhafter Anlagenberatung!",
+      "href": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz/823",
+      "date": "15.08.2006",
+      "reads": 2179,
+      "teaser": "DG Fonds gibt es viele, geprellte Anleger noch erheblich mehr.Die Situation und Entwicklung der DG Fonds kann allgemein als kritisch eingestuft werden.Bei den DG Fonds Nr.: 26, 30, 31, 34, 35, 37, und39 besteht nach Angaben in den letzten Rechenschaftsberichten sogar eine konkrete Insolvenzgefahr.Um so erfreulicher das Urteil des Landgericht Schweinfurt, 23 O 1311/04, das einer geprellten Anlegerin Schadenersatz zubilligt.",
+      "text": ""
+     },
+     {
+      "title": "Schrottimmobilie oder geschlossener Immobilienfonds – Banken versuchen Fehler bei der Widerrufsbelehrung nachträglich auszumerzen!",
+      "href": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz/884"
+     },
+     {
+      "title": "Steuervorteile der Lebensversicherung gegenüber Aktienfonds jetzt vom Bundesfinanzhof bestätigt",
+      "href": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz/1385"
+     },
+     {
+      "title": "Windkraftfonds – Rechtsanwalt Jörg Reich, Gießen, informiert,",
+      "href": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz/1587"
+     },
+     {
+      "title": "Windkraftfonds, das Urteil des OLG Hamm Az: 27 U 121/05 im Volltext",
+      "href": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz/1604"
+     }
+    ],
+    "img": "/images/themes/aktien-fonds-anlegerschutz.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/aktien-fonds-und-anlegerschutz"
+   },
+   {
+    "title": "Thema: Arbeit und Betrieb",
+    "links": [
+     {
+      "title": "Nichtraucherschutz am Arbeitsplatz",
+      "href": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb/228",
+      "date": "04.08.2010",
+      "reads": 2376,
+      "teaser": "Auch wenn das Passivrauchen erwiesenermaßen gesundheitsschädlich ist, hat der Arbeitgeber grundsätzlich nur im Rahmen des § 618 Abs. 1 BGB dafür zu sorgen, dass der Arbeitnehmer gegen Gefahren für Leben und Gesundheit geschützt wird. Etwas anderes gilt, wenn die Arbeitsstättenverordnung (ArbStättV).",
+      "text": ""
+     },
+     {
+      "title": "Sexuelle Belästigung am Arbeitsplatz",
+      "href": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb/230"
+     },
+     {
+      "title": "Abfindung sichern!",
+      "href": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb/232"
+     },
+     {
+      "title": "Diebstahl geringwertiger Sachen als Kündigungsgrund",
+      "href": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb/237"
+     },
+     {
+      "title": "Kündigungsfrist und Klagefrist",
+      "href": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb/238"
+     }
+    ],
+    "img": "/images/themes/arbeit-betrieb.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/arbeit-und-betrieb"
+   },
+   {
+    "title": "Thema: Auto und Verkehrsunfall",
+    "links": [
+     {
+      "title": "Trunkenheitsfahrt mit dem Fahrrad",
+      "href": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall/765",
+      "date": "28.07.2006",
+      "reads": 3491,
+      "teaser": "Auch wer in trunkenem Zustand per Pedal unterwegs ist, kann sich strafbar machen und sogar seine Fahrerlaubnis riskieren. Für die strafrechtlich relevante Trunkenheitsfahrt gibt es bei Kraftfahrern und Radfahrern unterschiedliche Grenzwerte. Während sich ein Kraftfahrzeugführer bereits bei einer festgestellten Blutalkoholkonzentration (BAK) ab 1,1 Promille sicher strafbar macht, liegt die Grenze der absoluten Fahrunsicherheit für Radfahrer bei 1,6 Promille.",
+      "text": "[![Profilbild Rechtsanwalt](https://www.anwalt24.de/themes/aw24/images/portrait-solid-male.svg)](https://www.anwalt24.de/anwalt/christian-demuth)"
+     },
+     {
+      "title": "Auffahrunfall im Straßenverkehr und kein Verschulden des auffahrenden hinteren Fahrzeuges?",
+      "href": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall/797"
+     },
+     {
+      "title": "Unfall = Mietwagen gratis ?",
+      "href": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall/828"
+     },
+     {
+      "title": "Kündigung des Arbeitsverhältnisses eines Taxifahrers nach einem Unfall - Rechtmäßig?",
+      "href": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall/900"
+     },
+     {
+      "title": "Führerscheintourismus mit Segen des EuGH",
+      "href": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall/1012"
+     }
+    ],
+    "img": "/images/themes/auto-verkehrsunfall.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/auto-und-verkehrsunfall"
+   },
+   {
+    "title": "Thema: Bauen und Immobilien",
+    "links": [
+     {
+      "title": "„Datenschutz“ im Internet – das Cookie!",
+      "href": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien/754",
+      "date": "24.07.2006",
+      "reads": 2033,
+      "teaser": "Cookies können dazu benutzt werden, um den Internet User auf Schritt und Tritt im Netz zu verfolgen.Das Wort Datenschutz wird so immer mehr zum Fremdwort. Die Programme, mit denen Menschen ausspioniert werden, werden immer perfekter, und sogenannte SAS-Institute versorgen weltweit mehr als 30000 Unternehmen mit solchen Analyseprogrammen.Tendenz steigend!Unternehmen wie Kranken-, Haushalts- oder Kfz Versicherungen decken damit Betrüger auf und Banken selektieren so ihre Kunden. Es geht darum den Kunden zu kennen.",
+      "text": ""
+     },
+     {
+      "title": "WEG-Reform: Verwalter muss zahlen",
+      "href": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien/760"
+     },
+     {
+      "title": "Deutscher Fernsehsender (privat) erwirkt Urteil gegen onlinetvrecorder",
+      "href": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien/863"
+     },
+     {
+      "title": "Die Botenzustellung als Alternative zum eingeschriebenen Brief mit Rückschein",
+      "href": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien/934"
+     },
+     {
+      "title": "Beweise sichern und Tatsachen aufklären: Das selbständige Beweisverfahren",
+      "href": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien/945"
+     }
+    ],
+    "img": "/images/themes/bauen-immobilien.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/bauen-und-immobilien"
+   },
+   {
+    "title": "Thema: Erbschaft und Testament",
+    "links": [
+     {
+      "title": "„Reiserecht“ – Stärkung des Verbraucherschutzes: Pressemitteilung zumBGH, Urteil vom 18.07.2006, AZ. X ZR 142/05",
+      "href": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament/743",
+      "date": "20.07.2006",
+      "reads": 1919,
+      "teaser": "\"Reiserecht\" - Stärkung des Verbraucherschutzes: Pressemitteilung zum BGH, Urteil vom 18.07.2006, AZ. X ZR 142/05Verkehrssicherungspflicht des Reiseveranstalters für eine Hotel-WasserrutscheDen Reiseveranstalter trifft eine Verkehrssicherungspflicht, die ihn verpflichtet, seine Vertragshotels und deren Einrichtungen darauf zu überprüfen, ob sie einen ausreichenden Sicherheitsstandard bieten.",
+      "text": ""
+     },
+     {
+      "title": "Absetzbarkeit der Kinderbetreuungskosten",
+      "href": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament/748"
+     },
+     {
+      "title": "Erben ohne Finanzamt",
+      "href": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament/759"
+     },
+     {
+      "title": "Testament? - das hat doch noch Zeit...",
+      "href": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament/825"
+     },
+     {
+      "title": "Erbschaftsteuerreform nimmt konkrete Züge an",
+      "href": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament/1163"
+     }
+    ],
+    "img": "/images/themes/erbschaft-testament.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/erbschaft-und-testament"
+   },
+   {
+    "title": "Thema: Familie und Ehescheidung",
+    "links": [
+     {
+      "title": "Unterhaltsrecht: Eltern im Pflegeheim - müssen die Kinder zahlen?",
+      "href": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung/210",
+      "date": "28.05.2009",
+      "reads": 7102,
+      "teaser": "Da die Pflegekosten immer weiter steigen, und die Renten nicht mehr erhöht werden, können viele Eltern oder Großeltern die Heimkosten oft nicht mehr selbst aufbringen. Häufig springt dann die Stadt bzw. Gemeinde ein und übernimmt den fehlenden Betrag - allerdings wird anschließend oft versucht, das Geld von den Kindern oder Enkeln zurückzubekommen, und da geht es schnell um einige Tausend Euro pro Monat!",
+      "text": "[![Rechtsanwalt Lars Finke, LL.M.](https://images-prd.anwalt24.de/drupalfs/styles/lawyer_sm/s3/lawyers/akf_logo_90x90_anwalt24.png?itok=q82T_Z-2)](https://www.anwalt24.de/anwalt/lars-finke-llm)"
+     },
+     {
+      "title": "Familienrecht: Eheaufhebung - oft schneller und billiger als eine Scheidung!",
+      "href": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung/213"
+     },
+     {
+      "title": "Unterhaltsrecht: Private Altersvorsorge - Abzugsposten beim Unterhalt!",
+      "href": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung/215"
+     },
+     {
+      "title": "Unterhaltsrecht: Unterhalt für volljährige Kinder - jetzt neu berechnen!",
+      "href": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung/223"
+     },
+     {
+      "title": "Scheidungsrecht: Scheidungskosten steuerlich absetzbar?",
+      "href": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung/257"
+     }
+    ],
+    "img": "/images/themes/familie-ehescheidung.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/familie-und-ehescheidung"
+   },
+   {
+    "title": "Thema: Freiberufler und Berufsrecht",
+    "links": [
+     {
+      "title": "Die Teilgemeinschaftspraxis",
+      "href": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht/866",
+      "date": "29.08.2006",
+      "reads": 1678,
+      "teaser": "Der Gesundheitsmarkt befindet sich derzeit im Umbruch. Das neue Vertragsarztrecht eröffnet der Ärzteschaft bisher ungeahnte Möglichkeiten der Kooperation. Der Grundsatz, dass ein Arzt prinzipiell nureiner Berufsausübungsgemeinschaft angehören soll, wurde aufgehoben. Nach neuem Berufsrecht dürfen sich Ärzte verschiedener Fachrichtungen zur Berufsausübung - auch beschränkt auf einzelne Leistungen - zusammenschließen. Zwar bleibt das Verbot der Zuweisung gegen Entgelt erhalten, allerdings bestehen beim Vorliegen eines zulässigen Gesellschaftszwecks keinerlei Bedenken, wenn bspw.",
+      "text": "[![Rechtsanwalt Dipl.-Finw. (FH) Stefan Neumann](https://images-prd.anwalt24.de/drupalfs/styles/lawyer_sm/s3/lawyers/ra-neumann-33378_1.jpg?itok=uoFPS33W)](https://www.anwalt24.de/anwalt/dipl-finw-fh-stefan-neumann)"
+     },
+     {
+      "title": "Das ach so verpönte Erfolgshonorar und wie der Gesetzgeber selbst die Rechtsanwälte darauf verweist",
+      "href": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht/1045"
+     },
+     {
+      "title": "Verfassungsbeschwerde (aus dem Jahre 2003 zu BRAGO-Zeiten) gegen die Versagung von Prozesskostenhilfe für eine beabsichtigte sofortige Beschwerde gegen die Versagung von Prozesskostenhilfe",
+      "href": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht/1046"
+     },
+     {
+      "title": "Pfändungsschutz der Altersvorsorge Selbständiger",
+      "href": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht/1241"
+     },
+     {
+      "title": "Die Freiwillige Feuerwehr: retten, bergen, löschen und Kündigungsschutz?",
+      "href": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht/1516"
+     }
+    ],
+    "img": "/images/themes/freiberufler-berufsrecht.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/freiberufler-und-berufsrecht"
+   },
+   {
+    "title": "Thema: Geistiges Eigentum und Urheberrecht",
+    "links": [
+     {
+      "title": "YouTube Ärger wegen Urheberrechtsverletzungen",
+      "href": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht/1024",
+      "date": "17.10.2006",
+      "reads": 1669,
+      "teaser": "Nachdem der Suchmaschinenbetreiber Google das Video-Portal YouTube übernommen hat, beabsichtigen großen Medienkonzerne das Portal wegen der Verletzung von Urheberrechten zu belangen.Bislang duldeten US-amerikanische Unternehmen wie News Corp., NBC Universal und  Viacom (MTV)die Verstöße gegen das Urheberrecht.Bei YouTube kann jedermann Videos auf der Seite platzieren. Dabei werden oft auch urheberrechtlich geschützte Musikclips oder Ausschnitte aus Fernsehsendungen eingestellt.",
+      "text": ""
+     },
+     {
+      "title": "BGH: Kein Urheberrechtsschutz an Berliner Mauer",
+      "href": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht/1705"
+     },
+     {
+      "title": "Neuregelung im Urheberrecht am 31. Oktober 2007 im Bundesgesetzblatt verkündet - was sind die Auswirkungen auf Abmahnopfer?",
+      "href": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht/1871"
+     },
+     {
+      "title": "Abmahnung durch kuw - Rechtsanwälte wegen Urheberrechtsverletzung: Download/Upload von Erotikfilmen über das Peer to Peer Netzwerk torrent",
+      "href": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht/2524"
+     },
+     {
+      "title": "Urheberrecht an Fotos, Bildern: Der Download fremder Bilder im Internet führt in der Regel zu einer Abmahnung",
+      "href": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht/2652"
+     }
+    ],
+    "img": "/images/themes/geistiges-eigentum.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/geistiges-eigentum-und-urheberrecht"
+   },
+   {
+    "title": "Thema: Gesundheit und Arzthaftung",
+    "links": [
+     {
+      "title": "Mehr Rechte für Patienten mit lebensbedrohlichen Krankheiten, denen Standardtherapien nicht helfen",
+      "href": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung/841",
+      "date": "20.08.2006",
+      "reads": 2511,
+      "teaser": "Vielen Menschen mit schwersten Erkrankungen, z.B. Krebs- oder Schmerzpatienten, helfen zugelassene Therapien nicht. Alternativtherapien, beispielsweise mit dem Wirkstoff THC aus der Cannabis-Pflanze \"Dronabinol\"),  werden von den gesetzlichen Krankenkassen aber meistens nicht bezahlt. Auch die Beihilfe für Beamte sperrt sich in solchen Fällen, insbesondere bei teuren Therapien oftmals. Dann bleibt nur der Verzicht auf die hilfreiche Behandlung oder es muss ein Weg gefunden werden, die oft kostspieligen Therapien privat zu bezahlen.",
+      "text": ""
+     },
+     {
+      "title": "Datenschutz auch bei Berufsunfähigkeits-Zusatzversicherung",
+      "href": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung/1110"
+     },
+     {
+      "title": "BGH: Frauenarzt muss Alimente zahlen!",
+      "href": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung/1127"
+     },
+     {
+      "title": "Patientenverfügung - wie ist die rechtliche Lage",
+      "href": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung/1138"
+     },
+     {
+      "title": "Vorsorgevollmacht in Gesundheitsangelegenheiten - worauf muss man achten",
+      "href": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung/1139"
+     }
+    ],
+    "img": "/images/themes/arztbesuch-arzthaftung.jpg",
+    "more": "https://www.anwalt24.de/fachartikel/gesundheit-und-arzthaftung"
+   }
+  ],
+  "introTitle": "Fachartikelsuche",
+  "intro": "Derzeit befinden sich 50.897 Fachartikel in unserer Datenbank. Nutzen Sie die Schnellsuche, um nach interessanten Beiträgen zu suchen.",
+  "title": "Die aktuellsten Fachartikel unserer Rechtsanwälte"
+ },
+ "lawyers": {
+  "title": "Anwaltssuche: Rechtsanwälte im Anwaltsverzeichnis",
+  "cities": [
+   {
+    "label": "Berlin",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=berlin"
+   },
+   {
+    "label": "Hamburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hamburg"
+   },
+   {
+    "label": "München",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=muenchen"
+   },
+   {
+    "label": "Köln",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=koeln"
+   },
+   {
+    "label": "Frankfurt am Main",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=frankfurt-am-main"
+   },
+   {
+    "label": "Stuttgart",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=stuttgart"
+   },
+   {
+    "label": "Düsseldorf",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=duesseldorf"
+   },
+   {
+    "label": "Leipzig",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=leipzig"
+   },
+   {
+    "label": "Dortmund",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=dortmund"
+   },
+   {
+    "label": "Essen, Ruhr",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=essen-ruhr"
+   },
+   {
+    "label": "Bremen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bremen"
+   },
+   {
+    "label": "Dresden",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=dresden"
+   },
+   {
+    "label": "Hannover",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hannover"
+   },
+   {
+    "label": "Nürnberg, Mittelfranken",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=nuernberg-mittelfranken"
+   },
+   {
+    "label": "Duisburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=duisburg"
+   },
+   {
+    "label": "Bochum",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bochum"
+   },
+   {
+    "label": "Wuppertal",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=wuppertal"
+   },
+   {
+    "label": "Bielefeld",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bielefeld"
+   },
+   {
+    "label": "Bonn",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bonn"
+   },
+   {
+    "label": "Münster, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=muenster-westfalen"
+   },
+   {
+    "label": "Karlsruhe, Baden",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=karlsruhe-baden"
+   },
+   {
+    "label": "Mannheim",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=mannheim"
+   },
+   {
+    "label": "Augsburg, Bayern",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=augsburg-bayern"
+   },
+   {
+    "label": "Wiesbaden",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=wiesbaden"
+   },
+   {
+    "label": "Mönchengladbach",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=moenchengladbach"
+   },
+   {
+    "label": "Gelsenkirchen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=gelsenkirchen"
+   },
+   {
+    "label": "Braunschweig",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=braunschweig"
+   },
+   {
+    "label": "Kiel",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=kiel"
+   },
+   {
+    "label": "Aachen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=aachen"
+   },
+   {
+    "label": "Chemnitz, Sachsen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=chemnitz-sachsen"
+   },
+   {
+    "label": "Halle (Saale)",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=halle-saale"
+   },
+   {
+    "label": "Magdeburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=magdeburg"
+   },
+   {
+    "label": "Freiburg im Breisgau",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=freiburg-im-breisgau"
+   },
+   {
+    "label": "Krefeld",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=krefeld"
+   },
+   {
+    "label": "Lübeck",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=luebeck"
+   },
+   {
+    "label": "Mainz am Rhein",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=mainz-am-rhein"
+   },
+   {
+    "label": "Erfurt",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=erfurt"
+   },
+   {
+    "label": "Oberhausen, Rheinland",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=oberhausen-rheinland"
+   },
+   {
+    "label": "Rostock",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=rostock"
+   },
+   {
+    "label": "Kassel, Hessen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=kassel-hessen"
+   },
+   {
+    "label": "Hagen, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hagen-westfalen"
+   },
+   {
+    "label": "Saarbrücken",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=saarbruecken"
+   },
+   {
+    "label": "Hamm, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hamm-westfalen"
+   },
+   {
+    "label": "Potsdam",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=potsdam"
+   },
+   {
+    "label": "Ludwigshafen am Rhein",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=ludwigshafen-am-rhein"
+   },
+   {
+    "label": "Mülheim an der Ruhr",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=muelheim-an-der-ruhr"
+   },
+   {
+    "label": "Oldenburg (Oldenburg)",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=oldenburg-oldenburg"
+   },
+   {
+    "label": "Osnabrück",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=osnabrueck"
+   },
+   {
+    "label": "Leverkusen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=leverkusen"
+   },
+   {
+    "label": "Heidelberg, Neckar",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=heidelberg-neckar"
+   },
+   {
+    "label": "Solingen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=solingen"
+   },
+   {
+    "label": "Darmstadt",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=darmstadt"
+   },
+   {
+    "label": "Herne, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=herne-westfalen"
+   },
+   {
+    "label": "Neuss",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=neuss"
+   },
+   {
+    "label": "Regensburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=regensburg"
+   },
+   {
+    "label": "Paderborn",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=paderborn"
+   },
+   {
+    "label": "Ingolstadt, Donau",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=ingolstadt-donau"
+   },
+   {
+    "label": "Offenbach am Main",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=offenbach-am-main"
+   },
+   {
+    "label": "Würzburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=wuerzburg"
+   },
+   {
+    "label": "Fürth, Bayern",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=fuerth-bayern"
+   },
+   {
+    "label": "Ulm, Donau",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=ulm-donau"
+   },
+   {
+    "label": "Heilbronn, Neckar",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=heilbronn-neckar"
+   },
+   {
+    "label": "Pforzheim",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=pforzheim"
+   },
+   {
+    "label": "Wolfsburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=wolfsburg"
+   },
+   {
+    "label": "Göttingen, Niedersachsen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=goettingen-niedersachsen"
+   },
+   {
+    "label": "Bottrop",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bottrop"
+   },
+   {
+    "label": "Reutlingen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=reutlingen"
+   },
+   {
+    "label": "Koblenz am Rhein",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=koblenz-am-rhein"
+   },
+   {
+    "label": "Bremerhaven",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bremerhaven"
+   },
+   {
+    "label": "Recklinghausen, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=recklinghausen-westfalen"
+   },
+   {
+    "label": "Bergisch Gladbach",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=bergisch-gladbach"
+   },
+   {
+    "label": "Erlangen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=erlangen"
+   },
+   {
+    "label": "Jena",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=jena"
+   },
+   {
+    "label": "Remscheid",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=remscheid"
+   },
+   {
+    "label": "Trier",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=trier"
+   },
+   {
+    "label": "Salzgitter",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=salzgitter"
+   },
+   {
+    "label": "Moers",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=moers"
+   },
+   {
+    "label": "Siegen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=siegen"
+   },
+   {
+    "label": "Hildesheim",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hildesheim"
+   },
+   {
+    "label": "Cottbus",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=cottbus"
+   },
+   {
+    "label": "Gütersloh",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=guetersloh"
+   },
+   {
+    "label": "Kaiserslautern",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=kaiserslautern"
+   },
+   {
+    "label": "Witten",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=witten"
+   },
+   {
+    "label": "Hanau",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=hanau"
+   },
+   {
+    "label": "Schwerin, Mecklenburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=schwerin-mecklenburg"
+   },
+   {
+    "label": "Gera",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=gera"
+   },
+   {
+    "label": "Esslingen am Neckar",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=esslingen-am-neckar"
+   },
+   {
+    "label": "Ludwigsburg, Württemberg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=ludwigsburg-wuerttemberg"
+   },
+   {
+    "label": "Iserlohn",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=iserlohn"
+   },
+   {
+    "label": "Düren, Rheinland",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=dueren-rheinland"
+   },
+   {
+    "label": "Tübingen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=tuebingen"
+   },
+   {
+    "label": "Zwickau",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=zwickau"
+   },
+   {
+    "label": "Flensburg",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=flensburg"
+   },
+   {
+    "label": "Gießen, Lahn",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=giessen-lahn"
+   },
+   {
+    "label": "Ratingen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=ratingen"
+   },
+   {
+    "label": "Lünen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=luenen"
+   },
+   {
+    "label": "Villingen-Schwenningen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=villingen-schwenningen"
+   },
+   {
+    "label": "Konstanz",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=konstanz"
+   },
+   {
+    "label": "Marl, Westfalen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=marl-westfalen"
+   },
+   {
+    "label": "Worms",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?stadt=worms"
+   }
+  ],
+  "fields": [
+   {
+    "label": "Arbeitsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1"
+   },
+   {
+    "label": "Familienrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=7"
+   },
+   {
+    "label": "Erbrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=8"
+   },
+   {
+    "label": "Verkehrsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=9"
+   },
+   {
+    "label": "Strafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=12"
+   },
+   {
+    "label": "Mietrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=22"
+   },
+   {
+    "label": "Gesellschaftsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=17"
+   },
+   {
+    "label": "Zivilrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1060"
+   },
+   {
+    "label": "Vertragsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1058"
+   },
+   {
+    "label": "Immobilienrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1071"
+   },
+   {
+    "label": "Handelsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=14"
+   },
+   {
+    "label": "Baurecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=11"
+   },
+   {
+    "label": "Steuerrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=84"
+   },
+   {
+    "label": "Wirtschaftsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=21"
+   },
+   {
+    "label": "Wohnungseigentumsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=28"
+   },
+   {
+    "label": "Kündigungsschutzrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=32"
+   },
+   {
+    "label": "Strafprozessrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3013"
+   },
+   {
+    "label": "Versicherungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=15"
+   },
+   {
+    "label": "Scheidungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=245"
+   },
+   {
+    "label": "Bußgeldrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1090"
+   },
+   {
+    "label": "Verkehrsstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=31"
+   },
+   {
+    "label": "Sozialrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=52"
+   },
+   {
+    "label": "Insolvenzrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1081"
+   },
+   {
+    "label": "Verkehrszivilrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=16"
+   },
+   {
+    "label": "Ordnungswidrigkeitenrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1098"
+   },
+   {
+    "label": "Privates Baurecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=30"
+   },
+   {
+    "label": "Unterhaltsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=33"
+   },
+   {
+    "label": "Bankrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=6"
+   },
+   {
+    "label": "Inkasso / Forderungseinzug",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1052"
+   },
+   {
+    "label": "Urheberrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3"
+   },
+   {
+    "label": "Steuerstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=78"
+   },
+   {
+    "label": "Wettbewerbsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=19"
+   },
+   {
+    "label": "Kaufrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=60"
+   },
+   {
+    "label": "Medizinrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=100"
+   },
+   {
+    "label": "Architektenrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=29"
+   },
+   {
+    "label": "Individualarbeitsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=48"
+   },
+   {
+    "label": "Wirtschaftsstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=79"
+   },
+   {
+    "label": "Arzthaftungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=63"
+   },
+   {
+    "label": "Grundstücksrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=38"
+   },
+   {
+    "label": "Jugendstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=61"
+   },
+   {
+    "label": "Markenrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=86"
+   },
+   {
+    "label": "Eherecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=18"
+   },
+   {
+    "label": "Pachtrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1088"
+   },
+   {
+    "label": "Verwaltungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=10"
+   },
+   {
+    "label": "Gewerblicher Rechtsschutz",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=25"
+   },
+   {
+    "label": "Datenschutzrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=133"
+   },
+   {
+    "label": "Betäubungsmittelstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=97"
+   },
+   {
+    "label": "IT-Recht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1077"
+   },
+   {
+    "label": "Kapitalmarktrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1074"
+   },
+   {
+    "label": "Mergers & Acquisitions",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1054"
+   },
+   {
+    "label": "Gewerberaummietrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=101"
+   },
+   {
+    "label": "Unternehmensnachfolgerecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1078"
+   },
+   {
+    "label": "Testamentsgestaltung",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3061"
+   },
+   {
+    "label": "Sorgerecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=130"
+   },
+   {
+    "label": "Vermögensauseinandersetzung",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=35"
+   },
+   {
+    "label": "Internetrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1076"
+   },
+   {
+    "label": "Mediation",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=80"
+   },
+   {
+    "label": "Schadensersatzrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3009"
+   },
+   {
+    "label": "Medienrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1094"
+   },
+   {
+    "label": "Kollektives Arbeitsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=49"
+   },
+   {
+    "label": "Erbschaftssteuerrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=5"
+   },
+   {
+    "label": "Pflichtteilsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3060"
+   },
+   {
+    "label": "Betriebsverfassungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3001"
+   },
+   {
+    "label": "Testamentsvollstreckung",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=106"
+   },
+   {
+    "label": "Öffentliches Baurecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=40"
+   },
+   {
+    "label": "Wohnraummietrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=36"
+   },
+   {
+    "label": "Fahrerlaubnisrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1072"
+   },
+   {
+    "label": "Kapitalanlagerecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1073"
+   },
+   {
+    "label": "Kapitalstrafrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=132"
+   },
+   {
+    "label": "Maklerrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=27"
+   },
+   {
+    "label": "Güterrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=72"
+   },
+   {
+    "label": "Sozialversicherungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=55"
+   },
+   {
+    "label": "Berufung und Revision in Strafsachen",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=131"
+   },
+   {
+    "label": "Elterliche Sorge",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=71"
+   },
+   {
+    "label": "Werkvertragsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1059"
+   },
+   {
+    "label": "Schmerzensgeldrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1080"
+   },
+   {
+    "label": "Kindschaftsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=129"
+   },
+   {
+    "label": "Migrationsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=70"
+   },
+   {
+    "label": "Vergaberecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1066"
+   },
+   {
+    "label": "Reiserecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=91"
+   },
+   {
+    "label": "Abmahnung",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3019"
+   },
+   {
+    "label": "Zwangsvollstreckungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=54"
+   },
+   {
+    "label": "Beamtenrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=89"
+   },
+   {
+    "label": "Betreuungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=13"
+   },
+   {
+    "label": "Zivilprozessrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1055"
+   },
+   {
+    "label": "Nichteheliche Lebensgemeinschaft",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=34"
+   },
+   {
+    "label": "Versorgungsausgleich",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=177"
+   },
+   {
+    "label": "Asylrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3021"
+   },
+   {
+    "label": "Rentenversicherungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=99"
+   },
+   {
+    "label": "Familienrechtliche Mediation",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=87"
+   },
+   {
+    "label": "Nachbarrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=112"
+   },
+   {
+    "label": "Nebenklage",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=3014"
+   },
+   {
+    "label": "Arztrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=24"
+   },
+   {
+    "label": "Internationales Privatrecht (IPR)",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=41"
+   },
+   {
+    "label": "Handelsvertreterrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1075"
+   },
+   {
+    "label": "Unfallversicherungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=56"
+   },
+   {
+    "label": "Haftungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=26"
+   },
+   {
+    "label": "Mitbestimmungsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=59"
+   },
+   {
+    "label": "Vereinsrecht",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1069"
+   },
+   {
+    "label": "Insolvenzverwaltung",
+    "href": "https://www.anwalt24.de/rechtsanwalt/rechtsanwaltssuche?rechtsgebiet=1082"
+   }
+  ],
+  "list": [
+   {
+    "img": "/images/lawyers/regina-thomas-8390676_7.jpg",
+    "alt": "Rechtsanwältin Regina Thomas",
+    "href": "https://www.anwalt24.de/anwalt/regina-thomas",
+    "spec": [],
+    "lines": [
+     "Rechtsanwältin",
+     "Regina Thomas Rechtsanwältin",
+     "Ritterstr. 8",
+     "61118Bad Vilbel"
+    ],
+    "fields": [
+     "Familienrecht",
+     "Erschließungsrecht",
+     "Öffentliches Baurecht",
+     "Baurecht",
+     "Verkehrsrecht",
+     "Versicherungsrecht",
+     "Zivilrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/bernd-gasteiger-ll-m",
+    "spec": [
+     "Fachanwalt für Arbeitsrecht",
+     "Fachanwalt für Handels- und Gesellschaftsrecht"
+    ],
+    "lines": [
+     "Rechtsanwälte Gasteiger Reitzer & Kollegen",
+     "Alte Weberei 2",
+     "87600Kaufbeuren"
+    ],
+    "fields": [
+     "Arbeitsrecht",
+     "Handelsrecht",
+     "Gesellschaftsrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/peter-goehringer-0",
+    "spec": [
+     "Fachanwalt für Verkehrsrecht"
+    ],
+    "lines": [
+     "Göhringer & Kollegen",
+     "Pforzheimer Str. 21",
+     "76227Karlsruhe"
+    ],
+    "fields": [
+     "Verkehrsrecht",
+     "Erbrecht",
+     "Versicherungsrecht",
+     "Strafrecht",
+     "Inkasso / Forderungseinzug"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/klaus-bode",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "Klaus Bode Rechtsanwalt",
+     "August-Bebel-Str. 3",
+     "07407Rudolstadt"
+    ],
+    "fields": [
+     "Zivilrecht",
+     "Strafrecht",
+     "Baurecht",
+     "Verkehrsrecht",
+     "Familienrecht",
+     "Arbeitsrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/bild26_0.jpg",
+    "alt": "Rechtsanwalt Thomas Brenner",
+    "href": "https://www.anwalt24.de/anwalt/thomas-brenner",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "Rechtsanwaltskanzlei Thomas Brenner",
+     "Brunnenstr. 10",
+     "95444Bayreuth"
+    ],
+    "fields": [
+     "Arbeitsrecht",
+     "Familienrecht",
+     "Kaufrecht",
+     "Bußgeldrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/florian-welter",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "AWK Rechtsanwälte",
+     "Heiligenbergstr. 36-38",
+     "66763Dillingen"
+    ],
+    "fields": [
+     "Erbrecht",
+     "Familienrecht",
+     "Ordnungswidrigkeitenrecht",
+     "Strafrecht",
+     "Zivilrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-female.svg",
+    "alt": "Profilbild Rechtsanwältin",
+    "href": "https://www.anwalt24.de/anwalt/christine-greiner-thumbach",
+    "spec": [
+     "Fachanwältin für Familienrecht"
+    ],
+    "lines": [
+     "Greiner, Kotzschmar, Reinold und Eichhorn Rechtsanwälte",
+     "Haagstr. 14",
+     "86316Friedberg"
+    ],
+    "fields": [
+     "Zivilrecht",
+     "Erbrecht",
+     "Familienrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-female.svg",
+    "alt": "Profilbild Rechtsanwältin",
+    "href": "https://www.anwalt24.de/anwalt/katharin-kellner",
+    "spec": [
+     "Fachanwältin für Familienrecht"
+    ],
+    "lines": [
+     "Kathrin Kellner Rechtsanwältin",
+     "Marienplatz 10",
+     "84130Dingolfing"
+    ],
+    "fields": [
+     "Zivilrecht",
+     "Erbrecht",
+     "Arbeitsrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/christopher-posch-8420583_8.jpg",
+    "alt": "Rechtsanwalt Christopher Posch",
+    "href": "https://www.anwalt24.de/anwalt/christopher-posch",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "Posch Frank Rechtsanwälte",
+     "Hafenstr. 2",
+     "34125Kassel"
+    ],
+    "fields": [
+     "Strafprozessrecht",
+     "Strafrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/dietmar-bartnik",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "Etter & Bartnik Rechtsanwälte",
+     "Ziegelhüttenstr. 22",
+     "88499Riedlingen"
+    ],
+    "fields": [
+     "Sozialrecht",
+     "Erbrecht",
+     "Familienrecht",
+     "Arbeitsrecht",
+     "## Weitere Rechtsanwälte, die überregional Mandate annehmen",
+     "Folgende Rechtsanwälte sind überregional, deutschlandweit oder europaweit tätig. Gerade in der heutigen Zeit ist eine rein digitale Vertretung ohne persönliche Vor-Ort-Termine problemlos. Telefon, E-Mail, Video-Telefonie und sicherer Datenaustausch (z.B. mit einer Online-Akte) machen es möglich. In vielen Fällen muss der Anwalt sowieso in der Stadt tätig werden, wo sich z.B. der Hauptsitze der gegnerischen Partei (Arbeitgeber, Versicherung, Behörde) befindet."
+    ]
+   },
+   {
+    "img": "/images/lawyers/joachim_oppertshaeuser.jpg",
+    "alt": "Rechtsanwalt Joachim Oppertshäuser",
+    "href": "https://www.anwalt24.de/anwalt/joachim-oppertshaeuser",
+    "spec": [
+     "Fachanwalt für Arbeitsrecht"
+    ],
+    "lines": [
+     "Arbeitsrechtskanzlei Oppertshäuser",
+     "Trimburgstr. 2",
+     "6\\. OG",
+     "81249München"
+    ],
+    "fields": [
+     "Arbeitsförderungsrecht",
+     "Betriebsverfassungsrecht",
+     "Individualarbeitsrecht",
+     "Kündigungsschutzrecht",
+     "Mitbestimmungsrecht",
+     "Rechtsschutzversicherungsrecht",
+     "Gesellschaftsrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/carsten-herrle-8416615_8.jpg",
+    "alt": "Rechtsanwalt Carsten Herrle",
+    "href": "https://www.anwalt24.de/anwalt/carsten-herrle",
+    "spec": [
+     "Fachanwalt für Strafrecht"
+    ],
+    "lines": [
+     "Carsten Herrle",
+     "Harmsstr. 83",
+     "24114Kiel"
+    ],
+    "fields": [
+     "Urheberrecht",
+     "Internetrecht",
+     "Betäubungsmittelstrafrecht",
+     "Strafprozessrecht",
+     "Strafrecht",
+     "Markenrecht",
+     "Wettbewerbsrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/tsmayer_0.jpg",
+    "alt": "RA  MAyer",
+    "href": "https://www.anwalt24.de/anwalt/tatjana-susanna-mayer",
+    "spec": [
+     "Fachanwältin für Familienrecht"
+    ],
+    "lines": [
+     "Tatjana Susanna Mayer",
+     "Bahnhofplatz 7",
+     "82054Sauerlach"
+    ],
+    "fields": [
+     "Erbrecht",
+     "Familienrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-female.svg",
+    "alt": "Profilbild Rechtsanwältin",
+    "href": "https://www.anwalt24.de/anwalt/christine-geistdoerfer-hoch",
+    "spec": [
+     "Fachanwältin für Sozialrecht",
+     "Fachanwältin für Familienrecht"
+    ],
+    "lines": [
+     "Rechtsanwälte Geistdörfer",
+     "Frankfurter Allee 40",
+     "10247Berlin"
+    ],
+    "fields": [
+     "Eherecht",
+     "Familienrecht",
+     "Nichteheliche Lebensgemeinschaft",
+     "Sorgerecht",
+     "Unterhaltsrecht",
+     "Mietrecht",
+     "Pflegeversicherungsrecht",
+     "Rentenversicherungsrecht",
+     "Sozialhilferecht",
+     "Sozialrecht",
+     "Strafprozessrecht",
+     "Strafrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/portrait-solid-male.svg",
+    "alt": "Profilbild Rechtsanwalt",
+    "href": "https://www.anwalt24.de/anwalt/achim-unden",
+    "spec": [
+     "Fachanwalt für Strafrecht",
+     "Fachanwalt für Verkehrsrecht"
+    ],
+    "lines": [
+     "Rechtsanwalt und FA StrafR und FA VerkehrsR Achim Unden",
+     "Gartenstr. 35",
+     "72764Reutlingen"
+    ],
+    "fields": [
+     "Verkehrsrecht",
+     "Bußgeldrecht",
+     "Berufung und Revision in Strafsachen",
+     "Betäubungsmittelstrafrecht",
+     "Jugendstrafrecht",
+     "Kapitalstrafrecht",
+     "Strafprozessrecht",
+     "Strafrecht",
+     "Verkehrsstrafrecht",
+     "Wirtschaftsstrafrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/b8b26699-a85c-45bb-95a2-4499939da4cf.png",
+    "alt": "Rechtsanwalt Hermann Kaufmann",
+    "href": "https://www.anwalt24.de/anwalt/hermann-kaufmann",
+    "spec": [
+     "Fachanwalt für Bank- und Kapitalmarktrecht",
+     "Fachanwalt für Insolvenzrecht"
+    ],
+    "lines": [
+     "Hermann Kaufmann Rechtsanwalt",
+     "Heilbronnstr. 2",
+     "Obergeschoss bei Rossmann - Eingang links",
+     "28832Achim"
+    ],
+    "fields": [
+     "Kapitalmarktrecht",
+     "Baurecht",
+     "Erbschaftssteuerrecht",
+     "Testamentsvollstreckung",
+     "Vermögensauseinandersetzung",
+     "Ausländisches Recht",
+     "Internationales Privatrecht (IPR)",
+     "Bankrecht",
+     "Darlehensrecht",
+     "Kreditrecht",
+     "Einkommensteuerrecht",
+     "Steuerrecht",
+     "Steuerstrafrecht",
+     "Wirtschaftsstrafrecht",
+     "Gesellschaftsrecht",
+     "Insolvenzrecht",
+     "Zwangsversteigerungsrecht",
+     "Services:",
+     "Abrechnung nach Vergütungsgesetz (RVG)",
+     "Abrechnung nach Stundenhonoraren",
+     "Abrechnung zum Festpreis",
+     "Erstberatung zum Pauschalpreis",
+     "kostenloser Rückruf",
+     "Information zur Beratungs- und Prozesskostenhilfe",
+     "Online-Akte (Sicherer Datenaustausch)",
+     "Online-Beratung per Video-Telefonie",
+     "Online verfügbare Formulare",
+     "Online Terminvereinbarung",
+     "Sonstige Dokumente zum Download",
+     "Besucherparkplatz",
+     "Vortragsveranstaltungen"
+    ]
+   },
+   {
+    "img": "/images/lawyers/anton_pfeffer_anwalt.png",
+    "alt": "Rechtsanwalt Anton Pfeffer",
+    "href": "https://www.anwalt24.de/anwalt/anton-pfeffer",
+    "spec": [
+     "Fachanwalt für Strafrecht"
+    ],
+    "lines": [
+     "Rechtsanwalt Anton Pfeffer",
+     "Nymphenburger Str. 154",
+     "80634München"
+    ],
+    "fields": [
+     "Fahrerlaubnisrecht",
+     "Verkehrsrecht",
+     "Verkehrszivilrecht",
+     "Bußgeldrecht",
+     "Waffenrecht",
+     "Betäubungsmittelstrafrecht",
+     "Jugendstrafrecht",
+     "Kapitalstrafrecht",
+     "Sexualstrafrecht",
+     "Strafprozessrecht",
+     "Strafrecht",
+     "Verkehrsstrafrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/2026-11-05-anwalt-sg-1_0.jpg",
+    "alt": "Rechtsanwalt Dipl.-Jur. Dipl.-Kfm. Sebastian Günnewig",
+    "href": "https://www.anwalt24.de/anwalt/dipl-jur-dipl-kfm-sebastian-guennewig",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "e-Commerce-Kanzlei Günnewig Rechtsanwälte",
+     "Vogelsanger Str. 348-350",
+     "50827Köln"
+    ],
+    "fields": [
+     "Urheberrecht",
+     "Datenschutzrecht",
+     "Medienrecht",
+     "Presserecht",
+     "Markenrecht",
+     "Wettbewerbsrecht",
+     "Services:",
+     "Abrechnung nach Vergütungsgesetz (RVG)",
+     "Abrechnung nach Stundenhonoraren",
+     "Abrechnung zum Festpreis",
+     "Erstberatung zum Pauschalpreis",
+     "kostenloser Rückruf",
+     "kostenloses Erstgespräch",
+     "Online-Akte (Sicherer Datenaustausch)",
+     "Online verfügbare Formulare",
+     "Formulare als Dokumentendownload",
+     "Notfallrufnummer",
+     "Barrierefreie Kanzlei",
+     "Vortragsveranstaltungen",
+     "Hausbesuche"
+    ]
+   },
+   {
+    "img": "/images/lawyers/rechtsanwalt_patrick_de_backer_frankfurt_2.png",
+    "alt": "Rechtsanwalt Patrick P. de Backer",
+    "href": "https://www.anwalt24.de/anwalt/patrick-p-de-backer",
+    "spec": [
+     "Fachanwalt für Arbeitsrecht"
+    ],
+    "lines": [
+     "De Backer Rechtsanwälte",
+     "Klettenbergstr. 14",
+     "60322Frankfurt"
+    ],
+    "fields": [
+     "Arbeitsrecht",
+     "Kündigungsschutzrecht",
+     "Erbrecht",
+     "Arzthaftungsrecht",
+     "Datenschutzrecht",
+     "Wehrrecht"
+    ]
+   },
+   {
+    "img": "/images/lawyers/markus-thamm-8426048_8.jpg",
+    "alt": "Rechtsanwalt Markus Thamm",
+    "href": "https://www.anwalt24.de/anwalt/markus-thamm",
+    "spec": [],
+    "lines": [
+     "Rechtsanwalt",
+     "Markus Thamm",
+     "Händelstr. 7",
+     "85521Ottobrunn"
+    ],
+    "fields": [
+     "Arbeitsrecht",
+     "Verkehrsrecht",
+     "Mietrecht",
+     "Ordnungswidrigkeitenrecht",
+     "Schadensersatzrecht",
+     "Schulrecht",
+     "Strafprozessrecht",
+     "Vertragsrecht",
+     "Services:",
+     "Abrechnung nach Vergütungsgesetz (RVG)",
+     "Erstberatung zum Pauschalpreis",
+     "Information zur Beratungs- und Prozesskostenhilfe",
+     "Notfallrufnummer"
+    ]
+   }
+  ]
+ }
+}

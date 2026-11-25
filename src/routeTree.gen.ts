@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AnwaltssucheRouteImport } from './routes/anwaltssuche'
+import { Route as FachanwaelteRouteImport } from './routes/fachanwaelte'
+import { Route as FachartikelRouteImport } from './routes/fachartikel'
+import { Route as GesetzeRouteImport } from './routes/gesetze'
+import { Route as KartensucheRouteImport } from './routes/kartensuche'
+import { Route as LexikonRouteImport } from './routes/lexikon'
+import { Route as SucheRouteImport } from './routes/suche'
+import { Route as UrteileRouteImport } from './routes/urteile'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AnwaltssucheRoute = AnwaltssucheRouteImport.update({
+  id: '/anwaltssuche',
+  path: '/anwaltssuche',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FachanwaelteRoute = FachanwaelteRouteImport.update({
+  id: '/fachanwaelte',
+  path: '/fachanwaelte',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FachartikelRoute = FachartikelRouteImport.update({
+  id: '/fachartikel',
+  path: '/fachartikel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GesetzeRoute = GesetzeRouteImport.update({
+  id: '/gesetze',
+  path: '/gesetze',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KartensucheRoute = KartensucheRouteImport.update({
+  id: '/kartensuche',
+  path: '/kartensuche',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LexikonRoute = LexikonRouteImport.update({
+  id: '/lexikon',
+  path: '/lexikon',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SucheRoute = SucheRouteImport.update({
+  id: '/suche',
+  path: '/suche',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UrteileRoute = UrteileRouteImport.update({
+  id: '/urteile',
+  path: '/urteile',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/anwaltssuche': typeof AnwaltssucheRoute
+  '/fachanwaelte': typeof FachanwaelteRoute
+  '/fachartikel': typeof FachartikelRoute
+  '/gesetze': typeof GesetzeRoute
+  '/kartensuche': typeof KartensucheRoute
+  '/lexikon': typeof LexikonRoute
+  '/suche': typeof SucheRoute
+  '/urteile': typeof UrteileRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/anwaltssuche': typeof AnwaltssucheRoute
+  '/fachanwaelte': typeof FachanwaelteRoute
+  '/fachartikel': typeof FachartikelRoute
+  '/gesetze': typeof GesetzeRoute
+  '/kartensuche': typeof KartensucheRoute
+  '/lexikon': typeof LexikonRoute
+  '/suche': typeof SucheRoute
+  '/urteile': typeof UrteileRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/anwaltssuche': typeof AnwaltssucheRoute
+  '/fachanwaelte': typeof FachanwaelteRoute
+  '/fachartikel': typeof FachartikelRoute
+  '/gesetze': typeof GesetzeRoute
+  '/kartensuche': typeof KartensucheRoute
+  '/lexikon': typeof LexikonRoute
+  '/suche': typeof SucheRoute
+  '/urteile': typeof UrteileRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/anwaltssuche'
+    | '/fachanwaelte'
+    | '/fachartikel'
+    | '/gesetze'
+    | '/kartensuche'
+    | '/lexikon'
+    | '/suche'
+    | '/urteile'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/anwaltssuche'
+    | '/fachanwaelte'
+    | '/fachartikel'
+    | '/gesetze'
+    | '/kartensuche'
+    | '/lexikon'
+    | '/suche'
+    | '/urteile'
+  id:
+    | '__root__'
+    | '/'
+    | '/anwaltssuche'
+    | '/fachanwaelte'
+    | '/fachartikel'
+    | '/gesetze'
+    | '/kartensuche'
+    | '/lexikon'
+    | '/suche'
+    | '/urteile'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AnwaltssucheRoute: typeof AnwaltssucheRoute
+  FachanwaelteRoute: typeof FachanwaelteRoute
+  FachartikelRoute: typeof FachartikelRoute
+  GesetzeRoute: typeof GesetzeRoute
+  KartensucheRoute: typeof KartensucheRoute
+  LexikonRoute: typeof LexikonRoute
+  SucheRoute: typeof SucheRoute
+  UrteileRoute: typeof UrteileRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/anwaltssuche': {
+      id: '/anwaltssuche'
+      path: '/anwaltssuche'
+      fullPath: '/anwaltssuche'
+      preLoaderRoute: typeof AnwaltssucheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fachanwaelte': {
+      id: '/fachanwaelte'
+      path: '/fachanwaelte'
+      fullPath: '/fachanwaelte'
+      preLoaderRoute: typeof FachanwaelteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fachartikel': {
+      id: '/fachartikel'
+      path: '/fachartikel'
+      fullPath: '/fachartikel'
+      preLoaderRoute: typeof FachartikelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gesetze': {
+      id: '/gesetze'
+      path: '/gesetze'
+      fullPath: '/gesetze'
+      preLoaderRoute: typeof GesetzeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kartensuche': {
+      id: '/kartensuche'
+      path: '/kartensuche'
+      fullPath: '/kartensuche'
+      preLoaderRoute: typeof KartensucheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lexikon': {
+      id: '/lexikon'
+      path: '/lexikon'
+      fullPath: '/lexikon'
+      preLoaderRoute: typeof LexikonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/suche': {
+      id: '/suche'
+      path: '/suche'
+      fullPath: '/suche'
+      preLoaderRoute: typeof SucheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/urteile': {
+      id: '/urteile'
+      path: '/urteile'
+      fullPath: '/urteile'
+      preLoaderRoute: typeof UrteileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AnwaltssucheRoute: AnwaltssucheRoute,
+  FachanwaelteRoute: FachanwaelteRoute,
+  FachartikelRoute: FachartikelRoute,
+  GesetzeRoute: GesetzeRoute,
+  KartensucheRoute: KartensucheRoute,
+  LexikonRoute: LexikonRoute,
+  SucheRoute: SucheRoute,
+  UrteileRoute: UrteileRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

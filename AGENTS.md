@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Site content copied from anwalt24.de lives in src/data (pages.json, menu.ts, home.ts); links go through components/site/A.tsx, which maps anwalt24.de URLs to local routes and opens the rest in a new tab, so one place decides internal vs external.
