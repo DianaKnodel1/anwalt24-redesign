@@ -1,0 +1,27 @@
+# Copy to /etc/systemd/system/immo2immo.service
+# Use this only if you run the site WITHOUT Docker.
+#
+# After copying:  sudo systemctl daemon-reload
+#                sudo systemctl enable --now immo2immo
+#
+# Put the real database values in /opt/apps/immo2immo/.env (chmod 600)
+# instead of writing them into this file.
+
+[Unit]
+Description=My Immo2Immo website
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/apps/immo2immo
+EnvironmentFile=-/opt/apps/immo2immo/.env
+Environment=HOST=127.0.0.1
+Environment=PORT=3001
+ExecStart=/usr/bin/node /opt/apps/immo2immo/.output/server/index.mjs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,26 @@
+# Automatic HTTPS reverse proxy for both sites.
+# Replace the two domain names with your own, then point each domain's
+# DNS A record at this server's IP address. Caddy fetches and renews the
+# certificates on its own as soon as the domain reaches this server.
+
+{
+  email admin@ihredomain.de
+}
+
+anwalt24.ihredomain.de {
+  encode zstd gzip
+  reverse_proxy anwalt24:3000
+}
+
+www.anwalt24.ihredomain.de {
+  redir https://anwalt24.ihredomain.de{uri} permanent
+}
+
+immo2immo.ihredomain.de {
+  encode zstd gzip
+  reverse_proxy immo2immo:3000
+}
+
+www.immo2immo.ihredomain.de {
+  redir https://immo2immo.ihredomain.de{uri} permanent
+}

@@ -1,0 +1,23 @@
+# Copy to /etc/systemd/system/anwalt24.service
+# Use this only if you run the site WITHOUT Docker.
+#
+# After copying:  sudo systemctl daemon-reload
+#                sudo systemctl enable --now anwalt24
+
+[Unit]
+Description=anwalt24 website
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/apps/anwalt24
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+ExecStart=/usr/bin/node /opt/apps/anwalt24/.output/server/index.mjs
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

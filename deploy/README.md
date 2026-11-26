@@ -1,0 +1,194 @@
+# Beide Seiten auf Ihrem eigenen Server
+
+Diese Dateien richten **anwalt24** und **My Immo2Immo** auf einem Server ein,
+jede Seite unter ihrer eigenen Domain, mit HTTPS.
+
+---
+
+## 1. Was Sie vorher brauchen
+
+| Was | Woher |
+| --- | --- |
+| Ein Server mit Ubuntu oder Debian, root-Zugang, öffentliche IP-Adresse | z. B. Hetzner, Netcup, Strato |
+| Zwei Domain-Adressen, z. B. `anwalt24.ihredomain.de` und `immo2immo.ihredomain.de` | Ihre Domain-Verwaltung |
+| Der Code beider Projekte als Git-Repository | Lovable: **Project settings → Git → Git sync** (GitHub, GitLab oder Bitbucket). Alternativ auf dem Bezahlplan: **Code-Editor → Download codebase** |
+| Docker auf dem Server | Schritt 2 |
+
+**DNS:** Tragen Sie bei jedem Domainnamen einen **A-Eintrag** auf die IP-Adresse
+Ihres Servers ein (bei einer Subdomain wie `anwalt24` genügt ein A-Eintrag für
+diese Subdomain). Ohne diesen Eintrag kann Caddy kein HTTPS-Zertifikat holen.
+
+---
+
+## 2. Was wo läuft
+
+- **anwalt24**: keine Datenbank, kein Login. Diese Seite läuft vollständig
+  auf Ihrem Server, ohne jede Verbindung zu Lovable.
+- **My Immo2Immo**: hat eine Datenbank (Objekte, Anfragen, Zugänge). Die
+  App läuft auf Ihrem Server, die Datenbank aber zuerst **weiter bei Lovable**,
+  solange Sie die Adresse in `.env` nicht ändern. Das funktioniert und ist der
+  schnellste Weg. Wie Sie die Datenbank komplett auf Ihren Server holen,
+  steht in Schritt 7.
+
+---
+
+## 3. Server vorbereiten
+
+```bash
+ssh root@IHRE-SERVER-IP
+apt update && apt full-upgrade -y
+apt install -y git curl
+curl -fsSL https://get.docker.com | sh
+```
+
+---
+
+## 4. Code und Deploy-Dateien ablegen
+
+```bash
+mkdir -p /opt/apps && cd /opt/apps
+git clone https://github.com/ICH/anwalt24.git
+git clone https://github.com/ICH/immo2immo.git
+
+# Das Deploy-Paket liegt im anwalt24-Repository.
+# Immo2Immo braucht dasselbe deploy/Dockerfile:
+cp -r anwalt24/deploy immo2immo/deploy
+
+# Build-Dateien (Dockerfile) und die Startdateien (compose, Caddyfile) getrennt halten:
+cp anwalt24/deploy/docker-compose.yml /opt/apps/docker-compose.yml
+cp anwalt24/deploy/Caddyfile          /opt/apps/Caddyfile
+cp anwalt24/deploy/.env.example       /opt/apps/.env
+```
+
+Ergebnis auf dem Server:
+
+```text
+/opt/apps/docker-compose.yml
+/opt/apps/Caddyfile
+/opt/apps/.env
+/opt/apps/anwalt24/     (mit deploy/Dockerfile)
+/opt/apps/immo2immo/    (mit deploy/Dockerfile)
+```
+
+---
+
+## 5. `.env` und `Caddyfile` ausfüllen
+
+`/opt/apps/.env` – Werte aus dem Immo2Immo-Projekt (Lovable →
+**Project settings → General**, oder die `.env` im heruntergeladenen Code):
+
+```text
+IMMO_VITE_SUPABASE_URL=https://...
+IMMO_VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
+IMMO_SUPABASE_URL=https://...
+IMMO_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
+IMMO_SUPABASE_SERVICE_ROLE_KEY=
+```
+
+`/opt/apps/Caddyfile` – die beiden Domainnamen und die Absender-Adresse
+für die Zertifikate eintragen.
+
+```bash
+chmod 600 /opt/apps/.env
+```
+
+---
+
+## 6. Starten
+
+```bash
+cd /opt/apps
+docker compose up -d --build
+```
+
+Das baut beide Seiten (ca. 2–5 Minuten) und startet sie. Caddy holt das
+HTTPS-Zertifikat automatisch, sobald die Domain-Adresse auf diesen Server zeigt.
+
+```bash
+docker compose ps          # beide Dienste müssen "running" zeigen
+docker compose logs -f     # Fehler ansehen, mit Strg+C beenden
+```
+
+**Wichtig:** Der Bau für den eigenen Server muss **auf dem Server** laufen.
+In der Lovable-Vorschau wird die Ziel-Einstellung ignoriert und für das
+Lovable-Hosting gebaut.
+
+---
+
+## 7. Immo2Immo-Datenbank auf Ihren Server holen (optional)
+
+**Weg A – Datenbank bleibt bei Lovable** (Standard aus Schritt 5): nichts zu tun,
+die App fragt von Ihrem Server aus die Lovable-Datenbank ab.
+
+**Weg B – eigene Datenbank:**
+
+1. In Lovable: **More → Database → Manage → Settings → Export project data →
+   Export → Start export**, fertige Datei unter **More → Storage** herunterladen.
+   Das ist ein PostgreSQL-`.backup`-Archiv (kein SQL-Datei-Import).
+2. Auf Ihrem Server eine PostgreSQL-Datenbank installieren (oder ein eigenes
+   Supabase-Setup) und das Archiv einspielen:
+   ```bash
+   pg_restore --username=postgres --dbname=immo2immo exportdatei.backup
+   ```
+   Die Tabellenstruktur liegt zusätzlich im Repository unter
+   `drizzle/migrations/` (Dateien in der Nummerierung ausführen).
+3. In `/opt/apps/.env` die vier Immo2Immo-Werte auf die neue Adresse und die
+   neuen Schlüssel setzen, dann neu bauen:
+   ```bash
+   docker compose up -d --build immo2immo
+   ```
+4. Zugangsdaten (E-Mail-Login) und hochgeladene Dateien: die Nutzerkonten
+   stecken im Export, **die Dateien aus dem Speicher nicht** – die müssen Sie
+   aus **More → Storage** einzeln herunterladen und in die neue Datenbank
+   hochladen.
+5. Erst danach den Lovable-Hintergrund abschalten.
+
+---
+
+## 8. Ohne Docker (Alternative)
+
+```bash
+# Node.js 22 installieren
+curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+apt install -y nodejs
+
+# Bauen (im jeweiligen Projektordner)
+cd /opt/apps/anwalt24
+npm install -g bun && bun install
+NITRO_PRESET=node-server npm run build
+
+cd /opt/apps/immo2immo
+bun install
+NITRO_PRESET=node-server npm run build
+```
+
+Dann die beiden Einträge aus `deploy/systemd/` nach
+`/etc/systemd/system/` kopieren (Immo2Immo läuft dort auf Port 3001),
+`sudo systemctl daemon-reload` und `sudo systemctl enable --now anwalt24 immo2immo`
+ausführen. Als HTTPS-Vermittler Caddy auf dem Server installieren und
+`deploy/Caddyfile` anpassen, wobei `anwalt24:3000` durch `127.0.0.1:3000` und
+`immo2immo:3000` durch `127.0.0.1:3001` ersetzt wird.
+
+---
+
+## 9. Prüfen
+
+- `https://anwalt24.ihredomain.de` – Startseite, Menü, Gesetze, Urteile,
+  Rechtswörterbuch, Fachartikel, Anwaltssuche, Kartensuche, Suche
+- `https://immo2immo.ihredomain.de` – Objekte, Einzelobjekt, Kontaktformular
+  (Absendung testen), Impressum, Datenschutz
+- Eine Unterseite direkt aufrufen und neu laden (zeigt, dass die Weiterleitung
+  der Adressen stimmt)
+- `docker compose logs --since=10m` – keine Fehler
+
+---
+
+## 10. Änderungen später einspielen
+
+```bash
+cd /opt/apps/anwalt24  && git pull && cd /opt/apps && docker compose up -d --build anwalt24
+cd /opt/apps/immo2immo && git pull && cd /opt/apps && docker compose up -d --build immo2immo
+```
+
+Ohne Docker: `git pull`, dann `NITRO_PRESET=node-server npm run build` im
+Projektordner und `sudo systemctl restart anwalt24` (bzw. `immo2immo`).

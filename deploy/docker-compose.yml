@@ -1,0 +1,65 @@
+# Copy this file to /opt/apps/docker-compose.yml on the server, together with
+# the Caddyfile, and keep both project folders next to it:
+#
+#   /opt/apps/docker-compose.yml
+#   /opt/apps/Caddyfile
+#   /opt/apps/.env              <- your real values, never committed to git
+#   /opt/apps/anwalt24/         <- cloned anwalt24 repository (contains deploy/Dockerfile)
+#   /opt/apps/immo2immo/        <- cloned Immo2Immo repository (contains deploy/Dockerfile)
+#
+# Start everything:  docker compose up -d --build
+# Follow the logs:   docker compose logs -f
+
+name: suleyman-apps
+
+services:
+  anwalt24:
+    build:
+      context: ./anwalt24
+      dockerfile: deploy/Dockerfile
+    container_name: anwalt24
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3000"
+
+  immo2immo:
+    build:
+      context: ./immo2immo
+      dockerfile: deploy/Dockerfile
+      args:
+        # Baked into the browser bundle at build time.
+        VITE_SUPABASE_URL: ${IMMO_VITE_SUPABASE_URL}
+        VITE_SUPABASE_PUBLISHABLE_KEY: ${IMMO_VITE_SUPABASE_PUBLISHABLE_KEY}
+    container_name: immo2immo
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3000"
+      # Read by the server code at runtime.
+      SUPABASE_URL: ${IMMO_SUPABASE_URL}
+      SUPABASE_PUBLISHABLE_KEY: ${IMMO_SUPABASE_PUBLISHABLE_KEY}
+      SUPABASE_SERVICE_ROLE_KEY: ${IMMO_SUPABASE_SERVICE_ROLE_KEY}
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - anwalt24
+      - immo2immo
+
+volumes:
+  caddy_data:
+  caddy_config:
