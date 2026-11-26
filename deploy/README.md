@@ -3,13 +3,16 @@
 Diese Dateien richten **anwalt24** und **My Immo2Immo** auf einem Server ein,
 jede Seite unter ihrer eigenen Domain, mit HTTPS.
 
+**Ihr Hosting-Ziel: ein eigener Ubuntu-VPS.** Beide Websites laufen dort
+als getrennte Docker-Dienste; Caddy ordnet jede Domain der passenden Website zu.
+
 ---
 
 ## 1. Was Sie vorher brauchen
 
 | Was | Woher |
 | --- | --- |
-| Ein Server mit Ubuntu oder Debian, root-Zugang, öffentliche IP-Adresse | z. B. Hetzner, Netcup, Strato |
+| Ein Ubuntu-VPS, SSH-Zugang mit sudo oder root, öffentliche IP-Adresse | Ihr VPS-Anbieter |
 | Zwei Domain-Adressen, z. B. `anwalt24.ihredomain.de` und `immo2immo.ihredomain.de` | Ihre Domain-Verwaltung |
 | Der Code beider Projekte als Git-Repository | Lovable: **Project settings → Git → Git sync** (GitHub, GitLab oder Bitbucket). Alternativ auf dem Bezahlplan: **Code-Editor → Download codebase** |
 | Docker auf dem Server | Schritt 2 |
@@ -34,12 +37,29 @@ diese Subdomain). Ohne diesen Eintrag kann Caddy kein HTTPS-Zertifikat holen.
 
 ## 3. Server vorbereiten
 
+Die Befehle setzen eine root-Sitzung voraus. Wenn Ihr Anbieter einen normalen
+SSH-Benutzer eingerichtet hat, melden Sie sich damit an und wechseln mit
+`sudo -i` zu root. Vor Systemupdates einen VPS-Snapshot erstellen.
+
 ```bash
 ssh root@IHRE-SERVER-IP
 apt update && apt full-upgrade -y
 apt install -y git curl
 curl -fsSL https://get.docker.com | sh
 ```
+
+In der Firewall des VPS-Anbieters müssen TCP-Port **80** und **443** erreichbar
+sein; den SSH-Port für Ihren Zugang ebenfalls offen lassen. Falls Ubuntu UFW
+bereits aktiv ist, dort zusätzlich HTTP und HTTPS erlauben:
+
+```bash
+ufw status
+# Nur bei aktiver UFW:
+ufw allow 80/tcp
+ufw allow 443/tcp
+```
+
+Die Website-Dienste bleiben hinter Caddy; Port 3000/3001 nicht öffentlich öffnen.
 
 ---
 
