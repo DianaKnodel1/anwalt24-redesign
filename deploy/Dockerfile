@@ -9,12 +9,11 @@
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
 
-# Use the official Bun binary rather than npm's optional-platform installer.
-COPY --from=oven/bun:1 /usr/local/bin/bun /usr/local/bin/bun
-
-# Both projects lock their dependencies with bun.
-COPY package.json bun.lock ./
-RUN bun install --frozen-lockfile
+# Use npm on the VPS: Bun requires SSE4.2, which older virtual CPUs lack.
+# npm does not consume bun.lock; package.json governs this deployment install.
+# Include optional packages because Vite's native tooling needs them.
+COPY package.json ./
+RUN npm install --include=optional --no-audit --no-fund
 
 COPY . .
 

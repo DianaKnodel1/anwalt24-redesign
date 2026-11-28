@@ -4,12 +4,14 @@ import { describe, expect, it } from "vitest";
 const dockerfile = readFileSync("deploy/Dockerfile", "utf8");
 
 describe("VPS build tool installation", () => {
-  it("copies the official Bun binary before installing locked dependencies", () => {
-    const binary = "COPY --from=oven/bun:1 /usr/local/bin/bun /usr/local/bin/bun";
-    const install = "RUN bun install --frozen-lockfile";
-    expect(dockerfile).toContain(binary);
+  it("installs dependencies without requiring Bun on the legacy VPS CPU", () => {
+    const manifest = "COPY package.json ./";
+    const install = "RUN npm install --include=optional --no-audit --no-fund";
+    expect(dockerfile).toContain(manifest);
     expect(dockerfile).toContain(install);
-    expect(dockerfile.indexOf(binary)).toBeLessThan(dockerfile.indexOf(install));
-    expect(dockerfile).not.toMatch(/npm install[^\n]*--global bun/);
+    expect(dockerfile.indexOf(manifest)).toBeLessThan(dockerfile.indexOf(install));
+    expect(dockerfile).not.toContain("oven/bun");
+    expect(dockerfile).not.toMatch(/RUN[^\n]*\bbun\b/);
+    expect(dockerfile).toContain('CMD ["node", ".output/server/index.mjs"]');
   });
 });

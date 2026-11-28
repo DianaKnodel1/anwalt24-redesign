@@ -168,6 +168,11 @@ docker compose logs -f     # Fehler ansehen, mit Strg+C beenden
 In der Lovable-Vorschau wird die Ziel-Einstellung ignoriert und für das
 Lovable-Hosting gebaut.
 
+**Ältere virtuelle CPUs:** Die VPS-Einrichtung verwendet npm statt Bun, weil
+Bun SSE4.2 voraussetzt. npm installiert nach `package.json`, nicht nach
+`bun.lock`; die auf Lovable verwendete Sperrdatei bleibt unverändert. Ob alle
+übrigen Werkzeuge auf dem konkreten VPS laufen, zeigt erst der erfolgreiche Bau.
+
 ---
 
 ## 7. Immo2Immo-Datenbank auf Ihren Server holen (optional)
@@ -209,11 +214,11 @@ apt install -y nodejs
 
 # Bauen (im jeweiligen Projektordner)
 cd /opt/apps/anwalt24
-npm install -g bun && bun install
+npm install --include=optional --no-audit --no-fund
 NITRO_PRESET=node-server npm run build
 
 cd /opt/apps/immo2immo
-bun install
+npm install --include=optional --no-audit --no-fund
 NITRO_PRESET=node-server npm run build
 ```
 
