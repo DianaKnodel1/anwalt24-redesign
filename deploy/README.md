@@ -18,7 +18,7 @@ als getrennte Docker-Dienste; Caddy ordnet jede Domain der passenden Website zu.
 | Docker auf dem Server | Schritt 2 |
 
 **DNS:** Jeder Domainname braucht einen **A-Eintrag** auf die IP-Adresse Ihres
-Servers, dazu einen **A-Eintrag für `www`**. Ohne diese Einträge kann Caddy kein
+Servers (**190.97.165.55**), dazu einen **A-Eintrag für `www`**. Ohne diese Einträge kann Caddy kein
 HTTPS-Zertifikat holen.
 
 Die Einträge macht man dort, wo die **Nameserver** der Domain stehen – das ist
@@ -39,7 +39,7 @@ erste Einrichtung empfehlen wir einen direkten Weg zum eigenen Server:
   **SSL/TLS → Overview → Full (strict)** eingeschaltet werden. Ein spezielles
   Cloudflare-Zertifikat ist dafür nicht erforderlich.
 
-Bei `neueszuhause24.com` je ein A-Eintrag für `@` und `www` auf die Server-IP
+Bei `neueszuhause24.com` je ein A-Eintrag für `@` und `www` auf `190.97.165.55`
 setzen. Alte A-Einträge für diese Namen ersetzen; AAAA-Einträge nur behalten,
 wenn sie ebenfalls diesen VPS erreichen. Andere Einträge, etwa für E-Mail,
 unverändert lassen. `neueszuhause24.de` gehört nicht Ihnen und wird nicht verwendet.
@@ -70,7 +70,7 @@ SSH-Benutzer eingerichtet hat, melden Sie sich damit an und wechseln mit
 `sudo -i` zu root. Vor Systemupdates einen VPS-Snapshot erstellen.
 
 ```bash
-ssh root@IHRE-SERVER-IP
+ssh root@190.97.165.55
 apt update && apt full-upgrade -y
 apt install -y git curl
 curl -fsSL https://get.docker.com | sh
