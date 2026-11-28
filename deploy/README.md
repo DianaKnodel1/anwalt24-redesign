@@ -13,13 +13,35 @@ als getrennte Docker-Dienste; Caddy ordnet jede Domain der passenden Website zu.
 | Was | Woher |
 | --- | --- |
 | Ein Ubuntu-VPS, SSH-Zugang mit sudo oder root, öffentliche IP-Adresse | Ihr VPS-Anbieter |
-| Zwei Domain-Adressen, z. B. `anwalt24.ihredomain.de` und `immo2immo.ihredomain.de` | Ihre Domain-Verwaltung |
+| Zwei Domain-Adressen: `der-anwalt24.com` für anwalt24, `neueszuhause24.de` für My Immo2Immo | beide schon registriert |
 | Der Code beider Projekte als Git-Repository | Lovable: **Project settings → Git → Git sync** (GitHub, GitLab oder Bitbucket). Alternativ auf dem Bezahlplan: **Code-Editor → Download codebase** |
 | Docker auf dem Server | Schritt 2 |
 
-**DNS:** Tragen Sie bei jedem Domainnamen einen **A-Eintrag** auf die IP-Adresse
-Ihres Servers ein (bei einer Subdomain wie `anwalt24` genügt ein A-Eintrag für
-diese Subdomain). Ohne diesen Eintrag kann Caddy kein HTTPS-Zertifikat holen.
+**DNS:** Jeder Domainname braucht einen **A-Eintrag** auf die IP-Adresse Ihres
+Servers, dazu einen **A-Eintrag für `www`**. Ohne diese Einträge kann Caddy kein
+HTTPS-Zertifikat holen.
+
+Die Einträge macht man dort, wo die **Nameserver** der Domain stehen – das ist
+nicht immer der Händler, bei dem man gekauft hat:
+
+| Domain | Gekauft bei | DNS tragen Sie ein bei |
+| --- | --- | --- |
+| `der-anwalt24.com` | Dynadot | **Cloudflare** (Nameserver `clyde.ns.cloudflare.com`, `dell.ns.cloudflare.com`) |
+| `neueszuhause24.de` | IONOS | **IONOS** (Nameserver `docks18.rzone.de`, `shades03.rzone.de`) |
+
+**Achtung bei `der-anwalt24.com`:** Diese Domain läuft gerade durch den
+Cloudflare-Schutz – die Adresse zeigt derzeit auf Cloudflare-IPs, nicht auf einen
+eigenen Server. Caddy braucht aber den direkten Weg. Zwei Möglichkeiten:
+
+- **Einfach:** In Cloudflare den A-Eintrag auf Ihre Server-IP setzen und
+  **DNS only** (graue Wolke) wählen. Caddy holt das Zertifikat dann selbst.
+- **Cloudflare behalten:** Die orange Wolke lassen, den A-Eintrag aber auf Ihre
+  Server-IP zeigen lassen, und in Cloudflare unter **SSL/TLS → Overview**
+  **Full (strict)** einstellen. Dann braucht Caddy ein Zertifikat von Cloudflare
+  statt ein eigenes – sagen Sie mir Bescheid, dann trage ich das ein.
+
+Bei `neueszuhause24.de` genügt in den IONOS-DNS-Einstellungen je ein A-Eintrag
+für `@` und für `www` auf die Server-IP.
 
 ---
 
@@ -105,8 +127,9 @@ IMMO_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 IMMO_SUPABASE_SERVICE_ROLE_KEY=
 ```
 
-`/opt/apps/Caddyfile` – die beiden Domainnamen und die Absender-Adresse
-für die Zertifikate eintragen.
+`/opt/apps/Caddyfile` – die beiden Domainnamen stehen schon drin
+(`der-anwalt24.com`, `neueszuhause24.de`). Prüfen Sie nur die Absender-Adresse
+für die Zertifikate: `email admin@der-anwalt24.com`.
 
 ```bash
 chmod 600 /opt/apps/.env
@@ -193,9 +216,9 @@ ausführen. Als HTTPS-Vermittler Caddy auf dem Server installieren und
 
 ## 9. Prüfen
 
-- `https://anwalt24.ihredomain.de` – Startseite, Menü, Gesetze, Urteile,
+- `https://der-anwalt24.com` – Startseite, Menü, Gesetze, Urteile,
   Rechtswörterbuch, Fachartikel, Anwaltssuche, Kartensuche, Suche
-- `https://immo2immo.ihredomain.de` – Objekte, Einzelobjekt, Kontaktformular
+- `https://neueszuhause24.de` – Objekte, Einzelobjekt, Kontaktformular
   (Absendung testen), Impressum, Datenschutz
 - Eine Unterseite direkt aufrufen und neu laden (zeigt, dass die Weiterleitung
   der Adressen stimmt)
