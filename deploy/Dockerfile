@@ -9,9 +9,12 @@
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
 
+# Use the official Bun binary rather than npm's optional-platform installer.
+COPY --from=oven/bun:1 /usr/local/bin/bun /usr/local/bin/bun
+
 # Both projects lock their dependencies with bun.
 COPY package.json bun.lock ./
-RUN npm install --no-audit --no-fund --global bun@1 && bun install --frozen-lockfile
+RUN bun install --frozen-lockfile
 
 COPY . .
 

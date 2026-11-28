@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Site content copied from anwalt24.de lives in src/data (pages.json, menu.ts, home.ts); links go through components/site/A.tsx, which maps anwalt24.de URLs to local routes and opens the rest in a new tab, so one place decides internal vs external.
+- VPS Docker builds copy Bun from the official oven/bun image into the Node build stage; this avoids npm's failing optional-platform binary installer while keeping Node for the production server.
