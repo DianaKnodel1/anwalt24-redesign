@@ -13,7 +13,7 @@ als getrennte Docker-Dienste; Caddy ordnet jede Domain der passenden Website zu.
 | Was | Woher |
 | --- | --- |
 | Ein Ubuntu-VPS, SSH-Zugang mit sudo oder root, öffentliche IP-Adresse | Ihr VPS-Anbieter |
-| Zwei Domain-Adressen: `der-anwalt24.com` für anwalt24, `neueszuhause24.de` für My Immo2Immo | beide schon registriert |
+| Zwei Domain-Adressen: `der-anwalt24.com` für anwalt24, `neueszuhause24.com` für My Immo2Immo | laut Nutzer bereits vorhanden |
 | Der Code beider Projekte als Git-Repository | Lovable: **Project settings → Git → Git sync** (GitHub, GitLab oder Bitbucket). Alternativ auf dem Bezahlplan: **Code-Editor → Download codebase** |
 | Docker auf dem Server | Schritt 2 |
 
@@ -27,21 +27,27 @@ nicht immer der Händler, bei dem man gekauft hat:
 | Domain | Gekauft bei | DNS tragen Sie ein bei |
 | --- | --- | --- |
 | `der-anwalt24.com` | Dynadot | **Cloudflare** (Nameserver `clyde.ns.cloudflare.com`, `dell.ns.cloudflare.com`) |
-| `neueszuhause24.de` | IONOS | **IONOS** (Nameserver `docks18.rzone.de`, `shades03.rzone.de`) |
+| `neueszuhause24.com` | gerade gekauft; Anbieter noch zu prüfen | Beim aktuellen DNS-Anbieter; bei Kauf über Lovable in den Domain-Einstellungen |
 
-**Achtung bei `der-anwalt24.com`:** Diese Domain läuft gerade durch den
-Cloudflare-Schutz – die Adresse zeigt derzeit auf Cloudflare-IPs, nicht auf einen
-eigenen Server. Caddy braucht aber den direkten Weg. Zwei Möglichkeiten:
+**Bei Cloudflare-DNS:** Vor dem Start die aktuellen Einträge prüfen. Für die
+erste Einrichtung empfehlen wir einen direkten Weg zum eigenen Server:
 
 - **Einfach:** In Cloudflare den A-Eintrag auf Ihre Server-IP setzen und
   **DNS only** (graue Wolke) wählen. Caddy holt das Zertifikat dann selbst.
-- **Cloudflare behalten:** Die orange Wolke lassen, den A-Eintrag aber auf Ihre
-  Server-IP zeigen lassen, und in Cloudflare unter **SSL/TLS → Overview**
-  **Full (strict)** einstellen. Dann braucht Caddy ein Zertifikat von Cloudflare
-  statt ein eigenes – sagen Sie mir Bescheid, dann trage ich das ein.
+- **Cloudflare später einschalten:** Erst Caddys HTTPS-Zertifikat bei grauer
+  Wolke ausstellen lassen und HTTPS testen. Danach kann die orange Wolke mit
+  **SSL/TLS → Overview → Full (strict)** eingeschaltet werden. Ein spezielles
+  Cloudflare-Zertifikat ist dafür nicht erforderlich.
 
-Bei `neueszuhause24.de` genügt in den IONOS-DNS-Einstellungen je ein A-Eintrag
-für `@` und für `www` auf die Server-IP.
+Bei `neueszuhause24.com` je ein A-Eintrag für `@` und `www` auf die Server-IP
+setzen. Alte A-Einträge für diese Namen ersetzen; AAAA-Einträge nur behalten,
+wenn sie ebenfalls diesen VPS erreichen. Andere Einträge, etwa für E-Mail,
+unverändert lassen. `neueszuhause24.de` gehört nicht Ihnen und wird nicht verwendet.
+
+Bei einem Kauf über Lovable: Domain-Einstellungen → Advanced → DNS records.
+Die Website soll auf den eigenen VPS zeigen, nicht mit dem Lovable-Hosting
+verbunden werden. Falls die Domain bereits verbunden wurde, vor DNS-Änderungen
+die angezeigte Verbindung und DNS-Verwaltung prüfen.
 
 ---
 
@@ -128,7 +134,7 @@ IMMO_SUPABASE_SERVICE_ROLE_KEY=
 ```
 
 `/opt/apps/Caddyfile` – die beiden Domainnamen stehen schon drin
-(`der-anwalt24.com`, `neueszuhause24.de`). Prüfen Sie nur die Absender-Adresse
+(`der-anwalt24.com`, `neueszuhause24.com`). Prüfen Sie nur die Absender-Adresse
 für die Zertifikate: `email admin@der-anwalt24.com`.
 
 ```bash
@@ -218,7 +224,7 @@ ausführen. Als HTTPS-Vermittler Caddy auf dem Server installieren und
 
 - `https://der-anwalt24.com` – Startseite, Menü, Gesetze, Urteile,
   Rechtswörterbuch, Fachartikel, Anwaltssuche, Kartensuche, Suche
-- `https://neueszuhause24.de` – Objekte, Einzelobjekt, Kontaktformular
+- `https://neueszuhause24.com` – Objekte, Einzelobjekt, Kontaktformular
   (Absendung testen), Impressum, Datenschutz
 - Eine Unterseite direkt aufrufen und neu laden (zeigt, dass die Weiterleitung
   der Adressen stimmt)

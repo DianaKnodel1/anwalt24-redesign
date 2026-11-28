@@ -18,11 +18,11 @@ www.der-anwalt24.com {
 }
 
 # --- My Immo2Immo: Immobilien ---
-neueszuhause24.de {
+neueszuhause24.com {
   encode zstd gzip
   reverse_proxy immo2immo:3000
 }
 
-www.neueszuhause24.de {
-  redir https://neueszuhause24.de{uri} permanent
+www.neueszuhause24.com {
+  redir https://neueszuhause24.com{uri} permanent
 }

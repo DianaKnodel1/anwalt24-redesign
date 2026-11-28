@@ -4,8 +4,9 @@
 - [x] Deploy-Paket für eigenen Server: deploy/ (Dockerfile, docker-compose, Caddyfile, systemd, .env.example, README)
 - [x] Server-Typ geklärt: eigener Ubuntu-VPS; Anleitung für SSH-Zugang und Firewall ergänzt, Docker-Pfad ist der Hauptweg
 - [x] Server-Bau nachgeprueft: NITRO_PRESET=node-server erzeugt lauffaehigen Node-Server, alle Seiten und Bilder antworten
-- [x] Domainnamen eingetragen: der-anwalt24.com -> anwalt24, neueszuhause24.de -> Immo2Immo (Caddyfile fertig)
-- [ ] Server-IP in die DNS-Eintragungen bringen: Cloudflare bei der-anwalt24.com (Schutz auf DNS only oder Full strict), IONOS bei neueszuhause24.de
-- [x] neueszuhause24.com: Nutzer hat den Kauf abgelehnt – Domain bleibt unregistriert, My Immo2Immo läuft unter neueszuhause24.de
+- [x] Domain-Zuordnung korrigiert: der-anwalt24.com -> anwalt24, neueszuhause24.com -> Immo2Immo; .de gehört nicht dem Nutzer
+- [ ] Ubuntu-VPS aufsetzen und beide Seiten testen – wartet auf öffentliche Server-IP und Klärung, ob der Nutzer SSH-Befehle ausführen kann; kein Server-Zugang vorhanden
+- [ ] DNS auf den VPS richten – wartet auf Server-IP; aktuelle DNS-Verwaltung prüfen, .de nicht verwenden
+- [x] neueszuhause24.com: laut Nutzer gerade gekauft; keinen weiteren Kauf anbieten
 - [ ] Immo2Immo: deploy/ dorthin übernehmen (dort selbst anfragen) und Datenbank-Entscheidung: Lovable behalten oder eigene Datenbank
 - [ ] Detailseiten nachbauen (Anwaltsprofil, Artikelseite, Gesetzestext, Urteil) – Currently Links auf anwalt24.de
