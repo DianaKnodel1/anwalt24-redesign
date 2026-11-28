@@ -6,6 +6,6 @@
 - [x] Server-Bau nachgeprueft: NITRO_PRESET=node-server erzeugt lauffaehigen Node-Server, alle Seiten und Bilder antworten
 - [x] Domainnamen eingetragen: der-anwalt24.com -> anwalt24, neueszuhause24.de -> Immo2Immo (Caddyfile fertig)
 - [ ] Server-IP in die DNS-Eintragungen bringen: Cloudflare bei der-anwalt24.com (Schutz auf DNS only oder Full strict), IONOS bei neueszuhause24.de
-- [ ] neueszuhause24.com ist frei und nicht registriert – nur kaufen, wenn der Nutzer das will
+- [x] neueszuhause24.com: Nutzer hat den Kauf abgelehnt – Domain bleibt unregistriert, My Immo2Immo läuft unter neueszuhause24.de
 - [ ] Immo2Immo: deploy/ dorthin übernehmen (dort selbst anfragen) und Datenbank-Entscheidung: Lovable behalten oder eigene Datenbank
 - [ ] Detailseiten nachbauen (Anwaltsprofil, Artikelseite, Gesetzestext, Urteil) – Currently Links auf anwalt24.de
