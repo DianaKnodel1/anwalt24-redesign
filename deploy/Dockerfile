@@ -9,6 +9,10 @@
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
 
+# npm 10 bundled with Node 22 can crash resolving peer dependencies (edgesOut).
+# npm 11 includes the resolver fix and remains compatible with Node 22.
+RUN npm install --global npm@11 --no-audit --no-fund
+
 # Use npm on the VPS: Bun requires SSE4.2, which older virtual CPUs lack.
 # npm does not consume bun.lock; package.json governs this deployment install.
 # Include optional packages because Vite's native tooling needs them.

@@ -172,6 +172,8 @@ Lovable-Hosting gebaut.
 Bun SSE4.2 voraussetzt. npm installiert nach `package.json`, nicht nach
 `bun.lock`; die auf Lovable verwendete Sperrdatei bleibt unverändert. Ob alle
 übrigen Werkzeuge auf dem konkreten VPS laufen, zeigt erst der erfolgreiche Bau.
+Der Docker-Bau aktualisiert npm zuvor auf Version 11, um den bekannten
+`edgesOut`-Fehler bei der Auflösung von Abhängigkeiten mit npm 10 zu vermeiden.
 
 ---
 
@@ -211,6 +213,9 @@ die App fragt von Ihrem Server aus die Lovable-Datenbank ab.
 # Node.js 22 installieren
 curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
 apt install -y nodejs
+
+# npm 10 kann bei der Installation mit einem edgesOut-Fehler abbrechen.
+npm install --global npm@11 --no-audit --no-fund
 
 # Bauen (im jeweiligen Projektordner)
 cd /opt/apps/anwalt24

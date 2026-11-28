@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Site content copied from anwalt24.de lives in src/data (pages.json, menu.ts, home.ts); links go through components/site/A.tsx, which maps anwalt24.de URLs to local routes and opens the rest in a new tab, so one place decides internal vs external.
-- VPS Docker builds use npm with optional dependencies in the Node stage, not Bun, because the target virtual CPU lacks Bun's required SSE4.2; npm resolves package.json independently of the Lovable bun.lock.
+- VPS installs upgrade to npm 11 before resolving optional dependencies, avoiding npm 10's edgesOut crash; use Node rather than Bun because the target CPU lacks SSE4.2, and npm resolves package.json independently of Lovable's bun.lock.

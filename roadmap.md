@@ -5,7 +5,7 @@
 - [x] Server-Typ geklärt: eigener Ubuntu-VPS; Anleitung für SSH-Zugang und Firewall ergänzt, Docker-Pfad ist der Hauptweg
 - [x] Server-Bau nachgeprueft: NITRO_PRESET=node-server erzeugt lauffaehigen Node-Server, alle Seiten und Bilder antworten
 - [x] Domain-Zuordnung korrigiert: der-anwalt24.com -> anwalt24, neueszuhause24.com -> Immo2Immo; .de gehört nicht dem Nutzer
-- [ ] Ubuntu-VPS: zuerst anwalt24 starten und testen – Code ist vorhanden; npm-Alternative vorbereitet, wartet auf erneuten Start durch den Nutzer auf dem VPS
+- [ ] Ubuntu-VPS: zuerst anwalt24 starten und testen – npm 10 bricht mit edgesOut ab; Aktualisierung auf npm 11 vorbereitet, wartet auf erneuten Start durch den Nutzer auf dem VPS
 - [ ] DNS auf 190.97.165.55 richten – wartet auf Prüfung und Änderung beim DNS-Anbieter, .de nicht verwenden
 - [x] VPS-Regel: Installation und Start dürfen Bun/SSE4.2 nicht voraussetzen – Dockerfile und Anleitung ohne Docker korrigiert; Compose für beide Websites, beide systemd-Dienste, README und Startkonfiguration gelesen; Anwendungssuche ohne Bun-Aufrufe; Immo2Immo-Code in diesem Projekt nicht verfügbar
 - [x] neueszuhause24.com: laut Nutzer gerade gekauft; keinen weiteren Kauf anbieten
