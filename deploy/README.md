@@ -93,6 +93,12 @@ Die Website-Dienste bleiben hinter Caddy; Port 3000/3001 nicht öffentlich öffn
 
 ## 4. Code und Deploy-Dateien ablegen
 
+Am einfachsten: beide Repositorys auf GitHub auf **public** stellen. Dann braucht
+`git clone` weder Passwort noch Token. Die Schlüssel stehen nicht im Code,
+sondern nur in `/opt/apps/.env` auf dem Server – ein öffentliches Repository
+gibt sie also nicht her. Prüfen Sie vor dem Öffentlichen Stellen in My Immo2Immo,
+dass dort keine Schlüssel-Datei (z. B. `.env` mit gefüllten Werten) mit hochgeladen wurde.
+
 ```bash
 mkdir -p /opt/apps && cd /opt/apps
 git clone https://github.com/ICH/anwalt24.git

@@ -5,7 +5,7 @@
 - [x] Server-Typ geklärt: eigener Ubuntu-VPS; Anleitung für SSH-Zugang und Firewall ergänzt, Docker-Pfad ist der Hauptweg
 - [x] Server-Bau nachgeprueft: NITRO_PRESET=node-server erzeugt lauffaehigen Node-Server, alle Seiten und Bilder antworten
 - [x] Domain-Zuordnung korrigiert: der-anwalt24.com -> anwalt24, neueszuhause24.com -> Immo2Immo; .de gehört nicht dem Nutzer
-- [ ] Ubuntu-VPS aufsetzen und beide Seiten testen – wartet auf öffentliche Server-IP und Klärung, ob der Nutzer SSH-Befehle ausführen kann; kein Server-Zugang vorhanden
+- [ ] Ubuntu-VPS aufsetzen und beide Seiten testen – Docker ist installiert; naechster Schritt: Code holen (beide Repositorys auf public stellen, dann klappt git clone ohne Anmeldung)
 - [ ] DNS auf den VPS richten – wartet auf Server-IP; aktuelle DNS-Verwaltung prüfen, .de nicht verwenden
 - [x] neueszuhause24.com: laut Nutzer gerade gekauft; keinen weiteren Kauf anbieten
 - [ ] Immo2Immo: deploy/ dorthin übernehmen (dort selbst anfragen) und Datenbank-Entscheidung: Lovable behalten oder eigene Datenbank
